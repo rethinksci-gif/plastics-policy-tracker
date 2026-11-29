@@ -1,8 +1,8 @@
-# Review report — 2026-11-28-issue-004
+# Review report — 2026-11-29-issue-004
 
 - **Decision:** hold (gate closed)
 - **Quarantine ratio:** 100%
-- **LLM calls this run:** 1
+- **LLM calls this run:** 2
 
 ## Why the gate is closed
 
@@ -52,6 +52,9 @@
   - source: https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)
   - quoted evidence absent from current original source
   - L3 reviewer: partially_supported (confidence 0.82); The source lists the procedure stage as 'Awaiting committee decision' and only shows the 11/11/2026 committee referral event; it does not explicitly support a stage change to 'parliament-council'.
+- `2026-11-29-001` **eu-wsr** (impact high) — Businesses and authorities now have an extra eight months, until 1 September 2027, to prepare for mandatory green-listed waste reporting.
+  - source: https://environment.ec.europa.eu/news_en
+  - L1 event-date: 2027-09-01 is after today 2026-11-29
 
 ## Layer 4: editorial review
 

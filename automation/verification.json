@@ -392,5 +392,14 @@
       "L3 reviewer: partially_supported (confidence 0.82); The source lists the procedure stage as 'Awaiting committee decision' and only shows the 11/11/2026 committee referral event; it does not explicitly support a stage change to 'parliament-council'."
     ],
     "review": "reviews/items/2026-11-27-002.json"
+  },
+  {
+    "id": "2026-11-29-001",
+    "status": "QUARANTINED",
+    "source_url": "https://environment.ec.europa.eu/news_en",
+    "reasons": [
+      "L1 event-date: 2027-09-01 is after today 2026-11-29"
+    ],
+    "review": "reviews/items/2026-11-29-001.json"
   }
 ]
