@@ -1,8 +1,8 @@
-# Review report — 2026-11-29-issue-004
+# Review report — 2026-11-30-issue-004
 
 - **Decision:** hold (gate closed)
 - **Quarantine ratio:** 100%
-- **LLM calls this run:** 2
+- **LLM calls this run:** 16
 
 ## Why the gate is closed
 
@@ -55,6 +55,13 @@
 - `2026-11-29-001` **eu-wsr** (impact high) — Businesses and authorities now have an extra eight months, until 1 September 2027, to prepare for mandatory green-listed waste reporting.
   - source: https://environment.ec.europa.eu/news_en
   - L1 event-date: 2027-09-01 is after today 2026-11-29
+- `2026-11-30-001` **eu-iaa** (impact medium) — The European Parliament's procedure file records a committee draft report (PE792.067) on the proposed Industrial Accelerator Act dated 11 September 2026. It also lists amendments tabled in committee on 13 October 2026.
+  - source: https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD)
+  - L1 event-age: event 2026-09-11 is 80 days before detection on 2026-11-30 (limit 60)
+- `2026-11-30-002` **eu-public-procurement** (impact medium) — The European Parliament announced the committee referral for procedure 2026/0265(COD) at first reading on 11 November 2026.
+  - source: https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)
+  - quoted evidence absent from current original source
+  - L3 reviewer: partially_supported (confidence 0.82); Proposed stage_change 'parliament-council' is not supported: the source records the event as an intra-Parliament step ('Committee referral announced in Parliament, 1st reading') and the stage reached is 'Awaiting committee decision'. Nothing in the source indicates the file has moved to the Council/parliament-council stage.; The interpretation asserts the procurement text contains 'recycled-content and circularity provisions'; the source lists only the instruments amended/repealed (e.g. Directive 2008/98, Regulation 2025/40) and says nothing about recycled-content or circularity obligations, so this slips in a new substantive fact.
 
 ## Layer 4: editorial review
 

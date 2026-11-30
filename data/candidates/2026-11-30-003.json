@@ -1,0 +1,20 @@
+{
+ "id": "2026-11-30-003",
+ "created": "2026-11-30",
+ "snapshot_id": "2026-11-30/dg-env-news-d89283ffd6",
+ "source_id": "dg-env-news",
+ "source_url": "https://environment.ec.europa.eu/news_en",
+ "source_trust": "official",
+ "title": "News - European Commission",
+ "triage": {
+  "relevance": 0.8,
+  "dossier_id": "eu-wsr",
+  "new_dossier_suggestion": null,
+  "category": "timetable",
+  "reason": "The DG Environment news reports that businesses and authorities now have an extra eight months, until 1 September 2027, to prepare for mandatory green-listed waste reporting under the Waste Shipment Regulation."
+ },
+ "draft": null,
+ "status": "discarded",
+ "review_id": null,
+ "issue": null
+}

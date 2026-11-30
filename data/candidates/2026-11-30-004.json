@@ -1,0 +1,38 @@
+{
+ "id": "2026-11-30-004",
+ "created": "2026-11-30",
+ "snapshot_id": "2026-11-30/dg-env-circular-9216205aa7",
+ "source_id": "dg-env-circular",
+ "source_url": "https://environment.ec.europa.eu/strategy/circular-economy_en",
+ "source_trust": "official",
+ "title": "Circular Economy - Environment - European Commission",
+ "triage": {
+  "relevance": 0.6,
+  "dossier_id": "eu-wsr",
+  "new_dossier_suggestion": null,
+  "category": "timetable",
+  "reason": "Alongside unchanged background on the Circular Economy Action Plan, the page's news list reports a new official deadline change extending mandatory green-listed waste shipment reporting under the Waste Shipment Regulation to 1 September 2027."
+ },
+ "draft": {
+  "dossier_id": "eu-wsr",
+  "date": "2026-11-25",
+  "summary": "Businesses and authorities now have an extra eight months, until 1 September 2027, to prepare for mandatory green-listed waste reporting. The change was reported in a news article published on 25 November 2026.",
+  "source_url": "https://environment.ec.europa.eu/strategy/circular-economy_en",
+  "source_quote": "Businesses and authorities now have an extra eight months — until 1 September 2027 — to prepare for mandatory green-listed waste reporting.",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": null,
+  "next_steps": [],
+  "key_dates": [
+   {
+    "date": "2027-09-01",
+    "text": "Deadline until which businesses and authorities have an extra eight months to prepare for mandatory green-listed waste reporting.",
+    "source_url": "https://environment.ec.europa.eu/strategy/circular-economy_en"
+   }
+  ],
+  "interpretation": "The deferral gives operators that ship green-listed waste and the competent authorities more time to put digital documentation in place, but the reporting obligation itself remains; recyclers and exporters should check that their systems are ready before 1 September 2027."
+ },
+ "status": "passed",
+ "review_id": "2026-11-30-004",
+ "issue": null
+}

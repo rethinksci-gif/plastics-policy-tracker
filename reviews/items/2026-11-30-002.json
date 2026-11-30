@@ -1,0 +1,99 @@
+{
+ "review_id": "2026-11-30-002",
+ "candidate_id": "2026-11-30-002",
+ "dossier_id": "eu-public-procurement",
+ "created": "2026-11-30T16:56:44.035242Z",
+ "impact": "medium",
+ "checks": [
+  {
+   "layer": 1,
+   "name": "schema",
+   "passed": true,
+   "severity": "info",
+   "detail": "valid"
+  },
+  {
+   "layer": 1,
+   "name": "trusted-domain",
+   "passed": true,
+   "severity": "info",
+   "detail": "domain trust: official"
+  },
+  {
+   "layer": 1,
+   "name": "safe-markdown",
+   "passed": true,
+   "severity": "info",
+   "detail": "plain prose"
+  },
+  {
+   "layer": 1,
+   "name": "url-200",
+   "passed": true,
+   "severity": "info",
+   "detail": "HTTP 200"
+  },
+  {
+   "layer": 1,
+   "name": "event-date",
+   "passed": true,
+   "severity": "info",
+   "detail": "2026-11-11 <= today 2026-11-30"
+  },
+  {
+   "layer": 1,
+   "name": "event-age",
+   "passed": true,
+   "severity": "info",
+   "detail": "event 2026-11-11 is 19 days before detection on 2026-11-30 (limit 60)"
+  },
+  {
+   "layer": 1,
+   "name": "stage-transition",
+   "passed": true,
+   "severity": "info",
+   "detail": "proposal -> parliament-council"
+  },
+  {
+   "layer": 1,
+   "name": "duplicate",
+   "passed": true,
+   "severity": "info",
+   "detail": "no duplicate"
+  },
+  {
+   "layer": 2,
+   "name": "quote-provenance",
+   "passed": true,
+   "severity": "info",
+   "detail": "verbatim quote found in snapshot"
+  }
+ ],
+ "llm_review": {
+  "verdict": "partially_supported",
+  "confidence": 0.82,
+  "checks": {
+   "quote_supports_summary": true,
+   "dates_match": true,
+   "numbers_match": true,
+   "bodies_match": true,
+   "references_match": true,
+   "no_exaggeration": false,
+   "stage_supported": false,
+   "next_steps_supported": true,
+   "translation_faithful": true
+  },
+  "issues": [
+   "Proposed stage_change 'parliament-council' is not supported: the source records the event as an intra-Parliament step ('Committee referral announced in Parliament, 1st reading') and the stage reached is 'Awaiting committee decision'. Nothing in the source indicates the file has moved to the Council/parliament-council stage.",
+   "The interpretation asserts the procurement text contains 'recycled-content and circularity provisions'; the source lists only the instruments amended/repealed (e.g. Directive 2008/98, Regulation 2025/40) and says nothing about recycled-content or circularity obligations, so this slips in a new substantive fact."
+  ]
+ },
+ "model": "deepseek-flash",
+ "confirm_review": null,
+ "confirm_model": null,
+ "outcome": "quarantined",
+ "reasons": [
+  "quoted evidence absent from current original source",
+  "L3 reviewer: partially_supported (confidence 0.82); Proposed stage_change 'parliament-council' is not supported: the source records the event as an intra-Parliament step ('Committee referral announced in Parliament, 1st reading') and the stage reached is 'Awaiting committee decision'. Nothing in the source indicates the file has moved to the Council/parliament-council stage.; The interpretation asserts the procurement text contains 'recycled-content and circularity provisions'; the source lists only the instruments amended/repealed (e.g. Directive 2008/98, Regulation 2025/40) and says nothing about recycled-content or circularity obligations, so this slips in a new substantive fact."
+ ]
+}

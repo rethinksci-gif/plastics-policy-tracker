@@ -401,5 +401,45 @@
       "L1 event-date: 2027-09-01 is after today 2026-11-29"
     ],
     "review": "reviews/items/2026-11-29-001.json"
+  },
+  {
+    "id": "2026-11-30-001",
+    "status": "QUARANTINED",
+    "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD)",
+    "reasons": [
+      "L1 event-age: event 2026-09-11 is 80 days before detection on 2026-11-30 (limit 60)"
+    ],
+    "review": "reviews/items/2026-11-30-001.json"
+  },
+  {
+    "id": "2026-11-30-002",
+    "status": "QUARANTINED",
+    "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)",
+    "reasons": [
+      "quoted evidence absent from current original source",
+      "L3 reviewer: partially_supported (confidence 0.82); Proposed stage_change 'parliament-council' is not supported: the source records the event as an intra-Parliament step ('Committee referral announced in Parliament, 1st reading') and the stage reached is 'Awaiting committee decision'. Nothing in the source indicates the file has moved to the Council/parliament-council stage.; The interpretation asserts the procurement text contains 'recycled-content and circularity provisions'; the source lists only the instruments amended/repealed (e.g. Directive 2008/98, Regulation 2025/40) and says nothing about recycled-content or circularity obligations, so this slips in a new substantive fact."
+    ],
+    "review": "reviews/items/2026-11-30-002.json"
+  },
+  {
+    "id": "2026-11-30-003",
+    "status": "REJECTED",
+    "source_url": "https://environment.ec.europa.eu/news_en",
+    "reasons": [],
+    "review": null
+  },
+  {
+    "id": "2026-11-30-004",
+    "status": "VERIFIED",
+    "source_url": "https://environment.ec.europa.eu/strategy/circular-economy_en",
+    "reasons": [],
+    "review": "reviews/items/2026-11-30-004.json"
+  },
+  {
+    "id": "2026-11-30-005",
+    "status": "REJECTED",
+    "source_url": "https://std.samr.gov.cn/gb/search/gbQueryPage?searchText=%E5%86%8D%E7%94%9F%E5%A1%91%E6%96%99&sortOrder=desc&pageSize=20&pageNumber=1",
+    "reasons": [],
+    "review": null
   }
 ]

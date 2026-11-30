@@ -1,0 +1,39 @@
+{
+ "id": "2026-11-30-001",
+ "created": "2026-11-30",
+ "snapshot_id": "2026-11-30/oeil-iaa-bb7c793d37",
+ "source_id": "oeil-iaa",
+ "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD)",
+ "source_trust": "official",
+ "title": "Procedure File: 2026/0068(COD) | Legislative Observatory | European Parliament",
+ "triage": {
+  "relevance": 0.65,
+  "dossier_id": "eu-iaa",
+  "new_dossier_suggestion": null,
+  "category": "legislative-step",
+  "reason": "The procedure file shows recent legislative activity on the Industrial Accelerator Act within the last 60 days—committee amendments tabled on 19/10/2026 and an ENVI committee opinion of 22/10/2026—with an indicative plenary first-reading vote set for 14/12/2026, marking a concrete step in the ordinary legislative procedure."
+ },
+ "draft": {
+  "dossier_id": "eu-iaa",
+  "date": "2026-09-11",
+  "summary": "The European Parliament's procedure file records a committee draft report (PE792.067) on the proposed Industrial Accelerator Act dated 11 September 2026. It also lists amendments tabled in committee on 13 October 2026.",
+  "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD)",
+  "source_quote": "Committee draft report PE792.067 11/09/2026 Amendments tabled in committee PE796.449 13/10/2026",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": null,
+  "next_steps": [
+   {
+    "date": "2026-12-14",
+    "text": "Indicative plenary sitting date, 1st reading.",
+    "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD)",
+    "status": "expected"
+   }
+  ],
+  "key_dates": [],
+  "interpretation": "The committee stage is where provisions relevant to plastics manufacturers would be shaped, so the tabled amendments are the texts to watch ahead of the indicative 14 December 2026 plenary sitting."
+ },
+ "status": "quarantined",
+ "review_id": "2026-11-30-001",
+ "issue": null
+}

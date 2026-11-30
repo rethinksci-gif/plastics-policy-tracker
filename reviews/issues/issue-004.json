@@ -1,7 +1,7 @@
 {
  "review_id": "issue-004",
- "issue": "2026-11-29-issue-004",
- "created": "2026-11-29T14:16:54.742031+00:00",
+ "issue": "2026-11-30-issue-004",
+ "created": "2026-11-30T16:57:03.835485+00:00",
  "decision": "hold",
  "would_publish": false,
  "hold_reasons": [
@@ -155,6 +155,29 @@
    "reasons": [
     "L1 event-date: 2027-09-01 is after today 2026-11-29"
    ]
+  },
+  {
+   "id": "2026-11-30-001",
+   "dossier": "eu-iaa",
+   "title": "Industrial Accelerator Act",
+   "impact": "medium",
+   "summary": "The European Parliament's procedure file records a committee draft report (PE792.067) on the proposed Industrial Accelerator Act dated 11 September 2026. It also lists amendments tabled in committee on 13 October 2026.",
+   "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD)",
+   "reasons": [
+    "L1 event-age: event 2026-09-11 is 80 days before detection on 2026-11-30 (limit 60)"
+   ]
+  },
+  {
+   "id": "2026-11-30-002",
+   "dossier": "eu-public-procurement",
+   "title": "Public Procurement Regulation",
+   "impact": "medium",
+   "summary": "The European Parliament announced the committee referral for procedure 2026/0265(COD) at first reading on 11 November 2026.",
+   "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)",
+   "reasons": [
+    "quoted evidence absent from current original source",
+    "L3 reviewer: partially_supported (confidence 0.82); Proposed stage_change 'parliament-council' is not supported: the source records the event as an intra-Parliament step ('Committee referral announced in Parliament, 1st reading') and the stage reached is 'Awaiting committee decision'. Nothing in the source indicates the file has moved to the Council/parliament-council stage.; The interpretation asserts the procurement text contains 'recycled-content and circularity provisions'; the source lists only the instruments amended/repealed (e.g. Directive 2008/98, Regulation 2025/40) and says nothing about recycled-content or circularity obligations, so this slips in a new substantive fact."
+   ]
   }
  ],
  "editorial_review": {
@@ -169,9 +192,9 @@
   "style_notes": {},
   "notes": ""
  },
- "llm_calls": 2,
+ "llm_calls": 16,
  "llm_usage": {
-  "prompt_tokens": 3066,
-  "completion_tokens": 6177
+  "prompt_tokens": 47251,
+  "completion_tokens": 21879
  }
 }
