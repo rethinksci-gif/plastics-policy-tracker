@@ -1,8 +1,8 @@
-# Review report — 2026-11-30-issue-004
+# Review report — 2026-12-01-issue-004
 
 - **Decision:** hold (gate closed)
 - **Quarantine ratio:** 100%
-- **LLM calls this run:** 16
+- **LLM calls this run:** 12
 
 ## Why the gate is closed
 
@@ -62,6 +62,13 @@
   - source: https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)
   - quoted evidence absent from current original source
   - L3 reviewer: partially_supported (confidence 0.82); Proposed stage_change 'parliament-council' is not supported: the source records the event as an intra-Parliament step ('Committee referral announced in Parliament, 1st reading') and the stage reached is 'Awaiting committee decision'. Nothing in the source indicates the file has moved to the Council/parliament-council stage.; The interpretation asserts the procurement text contains 'recycled-content and circularity provisions'; the source lists only the instruments amended/repealed (e.g. Directive 2008/98, Regulation 2025/40) and says nothing about recycled-content or circularity obligations, so this slips in a new substantive fact.
+- `2026-12-01-001` **eu-public-procurement** (impact medium) — On 11 November 2026, the referral of the Public Procurement Act proposal (procedure 2026/0265(COD)) to committee in Parliament was announced for the first reading.
+  - source: https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)
+  - quoted evidence absent from current original source
+  - L3 reviewer: partially_supported (confidence 0.80); The stage_change 'parliament-council' is not explicitly supported: the source records the stage as 'Awaiting committee decision' and only states that committee referral was announced in Parliament, without establishing a 'parliament-council' stage.; The interpretation introduces unsourced substantive content: the source does not mention 'procurement criteria on recycled and refurbished content' or that the IMCO rapporteur's draft report will be the 'first text' where such criteria can be amended.
+- `2026-12-01-002` **eu-ppwr** (impact high) — The Council and the European Parliament reached agreement on a proposal for a regulation suspending extended producer responsibility.
+  - source: https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/
+  - L1 url-200: HTTP 403
 
 ## Layer 4: editorial review
 

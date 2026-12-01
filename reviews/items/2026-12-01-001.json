@@ -1,0 +1,99 @@
+{
+ "review_id": "2026-12-01-001",
+ "candidate_id": "2026-12-01-001",
+ "dossier_id": "eu-public-procurement",
+ "created": "2026-12-01T23:54:45.592071Z",
+ "impact": "medium",
+ "checks": [
+  {
+   "layer": 1,
+   "name": "schema",
+   "passed": true,
+   "severity": "info",
+   "detail": "valid"
+  },
+  {
+   "layer": 1,
+   "name": "trusted-domain",
+   "passed": true,
+   "severity": "info",
+   "detail": "domain trust: official"
+  },
+  {
+   "layer": 1,
+   "name": "safe-markdown",
+   "passed": true,
+   "severity": "info",
+   "detail": "plain prose"
+  },
+  {
+   "layer": 1,
+   "name": "url-200",
+   "passed": true,
+   "severity": "info",
+   "detail": "HTTP 200"
+  },
+  {
+   "layer": 1,
+   "name": "event-date",
+   "passed": true,
+   "severity": "info",
+   "detail": "2026-11-11 <= today 2026-12-01"
+  },
+  {
+   "layer": 1,
+   "name": "event-age",
+   "passed": true,
+   "severity": "info",
+   "detail": "event 2026-11-11 is 20 days before detection on 2026-12-01 (limit 60)"
+  },
+  {
+   "layer": 1,
+   "name": "stage-transition",
+   "passed": true,
+   "severity": "info",
+   "detail": "proposal -> parliament-council"
+  },
+  {
+   "layer": 1,
+   "name": "duplicate",
+   "passed": true,
+   "severity": "info",
+   "detail": "no duplicate"
+  },
+  {
+   "layer": 2,
+   "name": "quote-provenance",
+   "passed": true,
+   "severity": "info",
+   "detail": "verbatim quote found in snapshot"
+  }
+ ],
+ "llm_review": {
+  "verdict": "partially_supported",
+  "confidence": 0.8,
+  "checks": {
+   "quote_supports_summary": true,
+   "dates_match": true,
+   "numbers_match": true,
+   "bodies_match": true,
+   "references_match": true,
+   "no_exaggeration": false,
+   "stage_supported": false,
+   "next_steps_supported": true,
+   "translation_faithful": true
+  },
+  "issues": [
+   "The stage_change 'parliament-council' is not explicitly supported: the source records the stage as 'Awaiting committee decision' and only states that committee referral was announced in Parliament, without establishing a 'parliament-council' stage.",
+   "The interpretation introduces unsourced substantive content: the source does not mention 'procurement criteria on recycled and refurbished content' or that the IMCO rapporteur's draft report will be the 'first text' where such criteria can be amended."
+  ]
+ },
+ "model": "deepseek-flash",
+ "confirm_review": null,
+ "confirm_model": null,
+ "outcome": "quarantined",
+ "reasons": [
+  "quoted evidence absent from current original source",
+  "L3 reviewer: partially_supported (confidence 0.80); The stage_change 'parliament-council' is not explicitly supported: the source records the stage as 'Awaiting committee decision' and only states that committee referral was announced in Parliament, without establishing a 'parliament-council' stage.; The interpretation introduces unsourced substantive content: the source does not mention 'procurement criteria on recycled and refurbished content' or that the IMCO rapporteur's draft report will be the 'first text' where such criteria can be amended."
+ ]
+}

@@ -1,28 +1,24 @@
 {
-  "checked_at": "2026-11-30T16:54:40.233301+00:00",
+  "checked_at": "2026-12-01T23:52:42.603424+00:00",
   "status": "hold",
   "last_publication": "2026-11-09-issue-003",
-  "last_successful_check": "2026-11-30T16:58:01Z",
+  "last_successful_check": "2026-12-01T23:54:45.712559+00:00",
   "reasons": [
     "no verified items; no empty or filler edition"
   ],
   "collection": {
     "new": [
-      "2026-11-30/oeil-iaa-bb7c793d37",
-      "2026-11-30/oeil-procurement-b666da9d35",
-      "2026-11-30/ep-envi-8cb8c38740",
-      "2026-11-30/dg-env-news-d89283ffd6",
-      "2026-11-30/dg-env-circular-9216205aa7",
-      "2026-11-30/de-zsvr-73f6cf94ad",
-      "2026-11-30/cn-samr-recycled-plastics-cedb4f436e",
-      "2026-11-30/cn-mee-d16b0793f1"
+      "2026-12-01/eu-have-your-say-788fb39817",
+      "2026-12-01/oeil-omnibus-epr-reps-ppwr-dd97a3c40e",
+      "2026-12-01/oeil-procurement-bfa0e8ce19",
+      "2026-12-01/council-press-07074ae5a8",
+      "2026-12-01/dg-env-news-049719c0c3",
+      "2026-12-01/govuk-search-36dd4be47b",
+      "2026-12-01/cn-ndrc-notices-85949853f7",
+      "2026-12-01/cn-mee-724be6ed51"
     ],
-    "unchanged": 122,
+    "unchanged": 101,
     "errors": {}
   },
-  "pending_snapshots": [],
-  "deployment_status": "confirmed",
-  "confirmed_revision": "04b9c68905db59b6232ce500791bea81d7b5dd94",
-  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/46467761100",
-  "last_confirmed_publication": "2026-11-09-issue-003"
+  "pending_snapshots": []
 }

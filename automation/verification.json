@@ -441,5 +441,31 @@
     "source_url": "https://std.samr.gov.cn/gb/search/gbQueryPage?searchText=%E5%86%8D%E7%94%9F%E5%A1%91%E6%96%99&sortOrder=desc&pageSize=20&pageNumber=1",
     "reasons": [],
     "review": null
+  },
+  {
+    "id": "2026-12-01-001",
+    "status": "QUARANTINED",
+    "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)",
+    "reasons": [
+      "quoted evidence absent from current original source",
+      "L3 reviewer: partially_supported (confidence 0.80); The stage_change 'parliament-council' is not explicitly supported: the source records the stage as 'Awaiting committee decision' and only states that committee referral was announced in Parliament, without establishing a 'parliament-council' stage.; The interpretation introduces unsourced substantive content: the source does not mention 'procurement criteria on recycled and refurbished content' or that the IMCO rapporteur's draft report will be the 'first text' where such criteria can be amended."
+    ],
+    "review": "reviews/items/2026-12-01-001.json"
+  },
+  {
+    "id": "2026-12-01-002",
+    "status": "QUARANTINED",
+    "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/",
+    "reasons": [
+      "L1 url-200: HTTP 403"
+    ],
+    "review": "reviews/items/2026-12-01-002.json"
+  },
+  {
+    "id": "2026-12-01-003",
+    "status": "REJECTED",
+    "source_url": "https://environment.ec.europa.eu/news_en",
+    "reasons": [],
+    "review": null
   }
 ]

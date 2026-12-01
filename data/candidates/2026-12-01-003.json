@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-01-003",
+ "created": "2026-12-01",
+ "snapshot_id": "2026-12-01/dg-env-news-049719c0c3",
+ "source_id": "dg-env-news",
+ "source_url": "https://environment.ec.europa.eu/news_en",
+ "source_trust": "official",
+ "title": "News - European Commission",
+ "triage": {
+  "relevance": 0.62,
+  "dossier_id": "eu-wsr",
+  "new_dossier_suggestion": null,
+  "category": "timetable",
+  "reason": "The Commission has given businesses and authorities an extra eight months, until 1 September 2027, to prepare for mandatory green-listed waste reporting — a concrete deadline change under the Waste Shipment Regulation that also covers plastic waste shipments."
+ },
+ "draft": null,
+ "status": "discarded",
+ "review_id": null,
+ "issue": null
+}
