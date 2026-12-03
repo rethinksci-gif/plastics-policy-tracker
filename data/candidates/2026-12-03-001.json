@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-03-001",
+ "created": "2026-12-03",
+ "snapshot_id": "2026-12-03/dg-env-news-46f5b6a2ef",
+ "source_id": "dg-env-news",
+ "source_url": "https://environment.ec.europa.eu/news_en",
+ "source_trust": "official",
+ "title": "News - European Commission",
+ "triage": {
+  "relevance": 0.8,
+  "dossier_id": "eu-wsr",
+  "new_dossier_suggestion": null,
+  "category": "timetable",
+  "reason": "It reports a concrete eight-month extension to 1 September 2027 for mandatory green-listed waste reporting under the Waste Shipment Regulation, which is relevant to plastic waste shipments."
+ },
+ "draft": null,
+ "status": "discarded",
+ "review_id": null,
+ "issue": null
+}

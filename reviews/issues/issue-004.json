@@ -1,7 +1,7 @@
 {
  "review_id": "issue-004",
- "issue": "2026-12-01-issue-004",
- "created": "2026-12-01T23:54:45.711364+00:00",
+ "issue": "2026-12-03-issue-004",
+ "created": "2026-12-03T05:02:01.847895+00:00",
  "decision": "hold",
  "would_publish": false,
  "hold_reasons": [
@@ -215,9 +215,9 @@
   "style_notes": {},
   "notes": ""
  },
- "llm_calls": 12,
+ "llm_calls": 10,
  "llm_usage": {
-  "prompt_tokens": 27440,
-  "completion_tokens": 18970
+  "prompt_tokens": 17366,
+  "completion_tokens": 5788
  }
 }
