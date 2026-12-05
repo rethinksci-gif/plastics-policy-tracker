@@ -1,8 +1,8 @@
-# Review report — 2026-12-04-issue-004
+# Review report — 2026-12-05-issue-004
 
 - **Decision:** hold (gate closed)
 - **Quarantine ratio:** 100%
-- **LLM calls this run:** 5
+- **LLM calls this run:** 7
 
 ## Why the gate is closed
 
@@ -69,6 +69,9 @@
 - `2026-12-01-002` **eu-ppwr** (impact high) — The Council and the European Parliament reached agreement on a proposal for a regulation suspending extended producer responsibility.
   - source: https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/
   - L1 url-200: HTTP 403
+- `2026-12-05-001` **eu-public-procurement** (impact medium) — On 11 November 2026, the European Parliament announced the committee referral of procedure 2026/0265(COD), the Public Procurement Act, in 1st reading. The status is awaiting committee decision.
+  - source: https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)
+  - quoted evidence absent from current original source
 
 ## Layer 4: editorial review
 

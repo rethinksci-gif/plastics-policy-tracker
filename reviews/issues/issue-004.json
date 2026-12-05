@@ -1,7 +1,7 @@
 {
  "review_id": "issue-004",
- "issue": "2026-12-04-issue-004",
- "created": "2026-12-04T05:57:47.972118+00:00",
+ "issue": "2026-12-05-issue-004",
+ "created": "2026-12-05T14:23:10.594878+00:00",
  "decision": "hold",
  "would_publish": false,
  "hold_reasons": [
@@ -201,6 +201,17 @@
    "reasons": [
     "L1 url-200: HTTP 403"
    ]
+  },
+  {
+   "id": "2026-12-05-001",
+   "dossier": "eu-public-procurement",
+   "title": "Public Procurement Regulation",
+   "impact": "medium",
+   "summary": "On 11 November 2026, the European Parliament announced the committee referral of procedure 2026/0265(COD), the Public Procurement Act, in 1st reading. The status is awaiting committee decision.",
+   "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)",
+   "reasons": [
+    "quoted evidence absent from current original source"
+   ]
   }
  ],
  "editorial_review": {
@@ -215,9 +226,9 @@
   "style_notes": {},
   "notes": ""
  },
- "llm_calls": 5,
+ "llm_calls": 7,
  "llm_usage": {
-  "prompt_tokens": 9053,
-  "completion_tokens": 1779
+  "prompt_tokens": 19578,
+  "completion_tokens": 5309
  }
 }
