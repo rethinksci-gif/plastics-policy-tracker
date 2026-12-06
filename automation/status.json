@@ -2,7 +2,7 @@
   "checked_at": "2026-12-06T14:25:08.923005+00:00",
   "status": "hold",
   "last_publication": "2026-11-09-issue-003",
-  "last_successful_check": "2026-12-06T14:26:09.364642+00:00",
+  "last_successful_check": "2026-12-06T14:27:18Z",
   "reasons": [
     "no verified items; no empty or filler edition"
   ],
@@ -13,5 +13,9 @@
       "eu-have-your-say": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=plastic&size=20&language=EN'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
     }
   },
-  "pending_snapshots": []
+  "pending_snapshots": [],
+  "deployment_status": "confirmed",
+  "confirmed_revision": "0a4629d9fd83a61b53da5fe70892eafb000f9a4b",
+  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/47660839725",
+  "last_confirmed_publication": "2026-11-09-issue-003"
 }
