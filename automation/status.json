@@ -1,25 +1,17 @@
 {
-  "checked_at": "2026-12-05T14:22:01.559224+00:00",
+  "checked_at": "2026-12-06T14:25:08.923005+00:00",
   "status": "hold",
   "last_publication": "2026-11-09-issue-003",
-  "last_successful_check": "2026-12-05T14:24:12Z",
+  "last_successful_check": "2026-12-06T14:26:09.364642+00:00",
   "reasons": [
     "no verified items; no empty or filler edition"
   ],
   "collection": {
-    "new": [
-      "2026-12-05/oeil-omnibus-epr-reps-ppwr-db00fa13ce",
-      "2026-12-05/oeil-procurement-019a21251a",
-      "2026-12-05/ep-press-f9cde8949a",
-      "2026-12-05/dg-env-news-f510b4835e",
-      "2026-12-05/cn-mee-f1698064c7"
-    ],
-    "unchanged": 107,
-    "errors": {}
+    "new": [],
+    "unchanged": 24,
+    "errors": {
+      "eu-have-your-say": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=plastic&size=20&language=EN'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+    }
   },
-  "pending_snapshots": [],
-  "deployment_status": "confirmed",
-  "confirmed_revision": "0f0c150742165fcf480c19455116e71c5dc5c65d",
-  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/47530242847",
-  "last_confirmed_publication": "2026-11-09-issue-003"
+  "pending_snapshots": []
 }

@@ -1,8 +1,8 @@
-# Review report — 2026-12-05-issue-004
+# Review report — 2026-12-06-issue-004
 
 - **Decision:** hold (gate closed)
 - **Quarantine ratio:** 100%
-- **LLM calls this run:** 7
+- **LLM calls this run:** 0
 
 ## Why the gate is closed
 
