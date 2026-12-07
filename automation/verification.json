@@ -348,9 +348,11 @@
   },
   {
     "id": "2026-11-25-003",
-    "status": "VERIFIED",
+    "status": "QUARANTINED",
     "source_url": "https://www.gov.uk/government/publications/confirmed-fees-2026-to-2027-extended-producer-responsibility-for-packaging",
-    "reasons": [],
+    "reasons": [
+      "verification incomplete or edition-level check failed"
+    ],
     "review": "reviews/items/2026-11-25-003.json"
   },
   {
@@ -371,9 +373,11 @@
   },
   {
     "id": "2026-11-26-003",
-    "status": "VERIFIED",
+    "status": "QUARANTINED",
     "source_url": "https://www.gov.uk/government/news/confirmed-202627-epr-for-packaging-fees-now-available",
-    "reasons": [],
+    "reasons": [
+      "verification incomplete or edition-level check failed"
+    ],
     "review": "reviews/items/2026-11-26-003.json"
   },
   {
@@ -430,9 +434,11 @@
   },
   {
     "id": "2026-11-30-004",
-    "status": "VERIFIED",
+    "status": "QUARANTINED",
     "source_url": "https://environment.ec.europa.eu/strategy/circular-economy_en",
-    "reasons": [],
+    "reasons": [
+      "quoted evidence absent from current original source"
+    ],
     "review": "reviews/items/2026-11-30-004.json"
   },
   {
@@ -483,5 +489,44 @@
       "quoted evidence absent from current original source"
     ],
     "review": "reviews/items/2026-12-05-001.json"
+  },
+  {
+    "id": "2026-12-07-001",
+    "status": "QUARANTINED",
+    "source_url": "https://www.europarl.europa.eu/committees/en/product/product-details/20261203CAN80051",
+    "reasons": [
+      "verification incomplete or edition-level check failed"
+    ],
+    "review": "reviews/items/2026-12-07-001.json"
+  },
+  {
+    "id": "2026-12-07-002",
+    "status": "QUARANTINED",
+    "source_url": "https://environment.ec.europa.eu/news_en",
+    "reasons": [
+      "L3 reviewer: partially_supported (confidence 0.90); The interpretation says 'Removing' the authorised representative requirement, while the source says the agreement is 'suspending' it; 'removing' overstates the permanence of the change.; The interpretation asserts the change happens 'without changing the substantive packaging obligations themselves'; the source does not state this, and it introduces a new obligation-related claim.; The interpretation says 'Converters and brand owners ... stand to benefit most'; the source only refers to relief for 'many EU producers who distribute small quantities', not which categories benefit most."
+    ],
+    "review": "reviews/items/2026-12-07-002.json"
+  },
+  {
+    "id": "2026-12-07-003",
+    "status": "VERIFIED",
+    "source_url": "https://environment.ec.europa.eu/strategy/circular-economy_en",
+    "reasons": [],
+    "review": "reviews/items/2026-12-07-003.json"
+  },
+  {
+    "id": "2026-12-07-004",
+    "status": "VERIFIED",
+    "source_url": "https://www.gov.uk/government/publications/confirmed-fees-2026-to-2027-extended-producer-responsibility-for-packaging",
+    "reasons": [],
+    "review": "reviews/items/2026-12-07-004.json"
+  },
+  {
+    "id": "2026-12-07-005",
+    "status": "REJECTED",
+    "source_url": "https://std.samr.gov.cn/gb/search/gbQueryPage?searchText=%E5%86%8D%E7%94%9F%E5%A1%91%E6%96%99&sortOrder=desc&pageSize=20&pageNumber=1",
+    "reasons": [],
+    "review": null
   }
 ]

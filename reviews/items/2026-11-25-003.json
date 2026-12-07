@@ -2,7 +2,7 @@
  "review_id": "2026-11-25-003",
  "candidate_id": "2026-11-25-003",
  "dossier_id": "uk-pepr",
- "created": "2026-11-25T15:38:32.941271Z",
+ "created": "2026-12-07T17:02:50.554682Z",
  "impact": "high",
  "checks": [
   {
@@ -38,7 +38,7 @@
    "name": "event-date",
    "passed": true,
    "severity": "info",
-   "detail": "2026-11-25 <= today 2026-11-25"
+   "detail": "2026-11-25 <= today 2026-12-07"
   },
   {
    "layer": 1,
@@ -71,7 +71,7 @@
  ],
  "llm_review": {
   "verdict": "supported",
-  "confidence": 0.9,
+  "confidence": 0.95,
   "checks": {
    "quote_supports_summary": true,
    "dates_match": true,

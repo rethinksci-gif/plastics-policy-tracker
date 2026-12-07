@@ -27,6 +27,16 @@ summary: Regulation (EU) 2025/40 on packaging and packaging waste replaces Direc
   into force on 11 February 2025 and applies from 12 August 2026. Detailed rules follow in implementing
   and delegated acts, with deadlines set out in the Commission's implementation timeline.
 updates:
+- date: '2026-12-01'
+  summary: On 1 December 2026, the Commission welcomed a political agreement suspending the authorised
+    representative requirement under packaging rules. The agreement concerns EU producers who distribute
+    small quantities of their products across the EU.
+  source_url: https://environment.ec.europa.eu/strategy/circular-economy_en
+  source_quote: |-
+    Commission welcomes political agreement suspending authorised representative requirement under packaging rules
+    The deal will reduce administrative burden and provide relief to many EU producers who distribute small quantities of their products across the EU.
+  source_lang: en
+  review_id: 2026-12-07-003
 - date: '2026-10-21'
   summary: The Commission opened a consultation on bio-based plastic packaging. The results will inform
     an assessment of the technological development and environmental performance of bio-based plastic

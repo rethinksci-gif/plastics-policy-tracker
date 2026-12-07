@@ -1,16 +1,13 @@
-# Review report — 2026-12-06-issue-004
+# Review report — 2026-12-07-issue-004
 
-- **Decision:** hold (gate closed)
-- **Quarantine ratio:** 100%
-- **LLM calls this run:** 0
-
-## Why the gate is closed
-
-- no verified items; no empty or filler edition
+- **Decision:** publish (gate open)
+- **Quarantine ratio:** 92%
+- **LLM calls this run:** 37
 
 ## Published items
 
-- none
+- `2026-12-07-003` eu-ppwr: On 1 December 2026, the Commission welcomed a political agreement suspending the authorised representative requirement under packaging rules. The agreement concerns EU producers who distribute small quantities of their products across the EU.
+- `2026-12-07-004` uk-pepr: The guidance 'Confirmed fees 2026 to 2027: Extended producer responsibility for packaging', published by PackUK and the Department for Environment, Food & Rural Affairs, sets out the 2026 to 2027 packaging waste disposal fees charged to large producers obligated under EPR for packaging. The page was updated on 25 November 2026 to the confirmed 2026 to 2027 fees.
 
 ## Quarantined items (not published)
 
@@ -72,12 +69,27 @@
 - `2026-12-05-001` **eu-public-procurement** (impact medium) — On 11 November 2026, the European Parliament announced the committee referral of procedure 2026/0265(COD), the Public Procurement Act, in 1st reading. The status is awaiting committee decision.
   - source: https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)
   - quoted evidence absent from current original source
+- `2026-11-30-004` **eu-wsr** (impact high) — Businesses and authorities now have an extra eight months, until 1 September 2027, to prepare for mandatory green-listed waste reporting. The change was reported in a news article published on 25 November 2026.
+  - source: https://environment.ec.europa.eu/strategy/circular-economy_en
+  - quoted evidence absent from current original source
+- `2026-12-07-002` **eu-ppwr** (impact high) — The Commission welcomed a political agreement suspending the authorised representative requirement under packaging rules. The Commission stated that the deal will reduce administrative burden and provide relief to many EU producers who distribute small quantities of their products across the EU.
+  - source: https://environment.ec.europa.eu/news_en
+  - L3 reviewer: partially_supported (confidence 0.90); The interpretation says 'Removing' the authorised representative requirement, while the source says the agreement is 'suspending' it; 'removing' overstates the permanence of the change.; The interpretation asserts the change happens 'without changing the substantive packaging obligations themselves'; the source does not state this, and it introduces a new obligation-related claim.; The interpretation says 'Converters and brand owners ... stand to benefit most'; the source only refers to relief for 'many EU producers who distribute small quantities', not which categories benefit most.
+- `2026-11-25-003` **uk-pepr** (impact high) — This guidance sets out the 2026 to 2027 packaging waste disposal fees charged to large producers obligated under extended producer responsibility for packaging who supply or import packaging in the UK. The page, published on 16 December 2025 by PackUK and the Department for Environment, Food & Rural Affairs, was updated on 25 November 2026 to the confirmed 2026 to 2027 packaging waste disposal fees.
+  - source: https://www.gov.uk/government/publications/confirmed-fees-2026-to-2027-extended-producer-responsibility-for-packaging
+  - L4 editor: fact_vs_interpretation_issues
+- `2026-11-26-003` **uk-pepr** (impact high) — PackUK published confirmed Extended Producer Responsibility for packaging waste disposal fees for 2026/27 on 25 November 2026. For 2026/27, producers pay modulated fees rated Green, Amber or Red according to the recyclability of the packaging they place on the market, in line with the Recyclability Assessment Methodology (RAM).
+  - source: https://www.gov.uk/government/news/confirmed-202627-epr-for-packaging-fees-now-available
+  - L4 editor: fact_vs_interpretation_issues
+- `2026-12-07-001` **eu-ppwr** (impact high) — A provisional agreement was reached on 1 December 2026 between the Parliament, the Council and the Commission on the Regulation suspending the rules on appointing an authorised representative for extended producer responsibility. ENVI Members will vote on 7 December on the agreement, whose final text covers only Regulation (EU) 2025/40 on packaging and packaging waste, and not Regulation (EU) 2023/1542.
+  - source: https://www.europarl.europa.eu/committees/en/product/product-details/20261203CAN80051
+  - L4 editor: fact_vs_interpretation_issues
 
 ## Layer 4: editorial review
 
 Passed: **True**
 
-
+No blocking factual issues found in the two published items. The PPWR item and UK EPR item are consistent with their sources and recorded history. The only notable gap is the high-impact Waste Shipment Regulation, which has quarantined items but no published coverage in this issue.
 
 ### Blocking (factual) findings
 
@@ -86,4 +98,8 @@ None.
 ### Style and terminology notes (reported only, not blocking)
 
 None.
+
+### High-impact dossiers with held or missing items
+
+- eu-wsr
 

@@ -25,6 +25,16 @@ summary: The Producer Responsibility Obligations (Packaging and Packaging Waste)
   meet recycling obligations with PRNs or PERNs, and pay a waste disposal fee for household packaging
   to PackUK, the scheme administrator; small producers have fewer obligations.
 updates:
+- date: '2026-11-25'
+  summary: 'The guidance ''Confirmed fees 2026 to 2027: Extended producer responsibility for packaging'',
+    published by PackUK and the Department for Environment, Food & Rural Affairs, sets out the 2026 to
+    2027 packaging waste disposal fees charged to large producers obligated under EPR for packaging. The
+    page was updated on 25 November 2026 to the confirmed 2026 to 2027 fees.'
+  source_url: https://www.gov.uk/government/publications/confirmed-fees-2026-to-2027-extended-producer-responsibility-for-packaging
+  source_quote: Waste disposal fees for 2026 to 2027 that will be charged to large producers obligated
+    under extended producer responsibility (EPR) for packaging.
+  source_lang: en
+  review_id: 2026-12-07-004
 - date: '2026-10-28'
   summary: Guidance on waste disposal fees for large producers under EPR for packaging states that the
     fees are based on local authorities’ waste management costs and depend on the weight and type of household
@@ -49,7 +59,13 @@ updates:
   review_id: seed-uk-pepr-001
 next_steps: []
 key_dates:
+- date: '2025-12-16'
+  text: Guidance first published.
+  source_url: https://www.gov.uk/government/publications/confirmed-fees-2026-to-2027-extended-producer-responsibility-for-packaging
 - date: '2026-04-01'
   text: Start of the assessment year that runs from 1 April 2026 to 31 March 2027, for which PackUK published
     illustrative waste disposal fees in December 2025.
   source_url: https://www.gov.uk/guidance/waste-disposal-fees-for-large-producers-under-epr-for-packaging
+- date: '2026-11-25'
+  text: Page updated to the confirmed 2026 to 2027 packaging waste disposal fees.
+  source_url: https://www.gov.uk/government/publications/confirmed-fees-2026-to-2027-extended-producer-responsibility-for-packaging

@@ -1,21 +1,26 @@
 {
-  "checked_at": "2026-12-06T14:25:08.923005+00:00",
-  "status": "hold",
-  "last_publication": "2026-11-09-issue-003",
-  "last_successful_check": "2026-12-06T14:27:18Z",
-  "reasons": [
-    "no verified items; no empty or filler edition"
-  ],
+  "checked_at": "2026-12-07T16:59:26.398268+00:00",
+  "status": "publish",
+  "last_publication": "2026-12-07-issue-004",
+  "last_successful_check": "2026-12-07T17:07:05.404279+00:00",
+  "reasons": [],
   "collection": {
-    "new": [],
-    "unchanged": 24,
+    "new": [
+      "2026-12-07/oeil-iaa-bc8edea20e",
+      "2026-12-07/ep-envi-e876cfa290",
+      "2026-12-07/dg-env-news-5351a39b46",
+      "2026-12-07/dg-env-circular-1118ec1701",
+      "2026-12-07/govuk-search-89301d9100",
+      "2026-12-07/govuk-search-e802681597",
+      "2026-12-07/de-zsvr-7a27dccf66",
+      "2026-12-07/cn-samr-recycled-plastics-d97159c558",
+      "2026-12-07/cn-mee-1ab3197c14"
+    ],
+    "unchanged": 35,
     "errors": {
-      "eu-have-your-say": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=plastic&size=20&language=EN'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+      "eu-have-your-say": "HTTPStatusError: Server error '500 Internal Server Error' for url 'https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?text=plastic&size=20&language=EN'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500",
+      "unep-inc": "HTTPStatusError: HTTP 403 (empty=False)"
     }
   },
-  "pending_snapshots": [],
-  "deployment_status": "confirmed",
-  "confirmed_revision": "0a4629d9fd83a61b53da5fe70892eafb000f9a4b",
-  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/47660839725",
-  "last_confirmed_publication": "2026-11-09-issue-003"
+  "pending_snapshots": []
 }

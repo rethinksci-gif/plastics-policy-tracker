@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-07-001",
+ "created": "2026-12-07",
+ "snapshot_id": "2026-12-07/ep-envi-e876cfa290",
+ "source_id": "ep-envi",
+ "source_url": "https://www.europarl.europa.eu/committees/en/product/product-details/20261203CAN80051",
+ "source_trust": "official",
+ "title": "Vote on the outcome of negotiations on Extended Producer Responsibility | Highlights | Home | ENVI | Committees | European Parliament",
+ "triage": {
+  "relevance": 0.85,
+  "dossier_id": "eu-ppwr",
+  "new_dossier_suggestion": null,
+  "category": "legislative-step",
+  "reason": "ENVI is voting on 7 December 2026 on the provisional agreement reached on 1 December 2026 on a Regulation suspending authorised-representative rules for EPR under the PPWR (Regulation (EU) 2025/40), a concrete legislative step with a new entry-into-force rule (three days after OJ publication) and a suspension until 1 January 2032."
+ },
+ "draft": {
+  "dossier_id": "eu-ppwr",
+  "date": "2026-12-01",
+  "summary": "A provisional agreement was reached on 1 December 2026 between the Parliament, the Council and the Commission on the Regulation suspending the rules on appointing an authorised representative for extended producer responsibility. ENVI Members will vote on 7 December on the agreement, whose final text covers only Regulation (EU) 2025/40 on packaging and packaging waste, and not Regulation (EU) 2023/1542.",
+  "source_url": "https://www.europarl.europa.eu/committees/en/product/product-details/20261203CAN80051",
+  "source_quote": "On 7 December, ENVI Members will vote on the provisional agreement reached on 1 December 2026 between the Parliament, the Council and the Commission on the Regulation suspending the rules on appointing an authorised representative for extended producer responsibility (EPR). The proposal was presented in December 2025 as part of the Environmental Omnibus package, with the aim of reducing administrative burden. The final text covers only Regulation (EU) 2025/40 on packaging and packaging waste, and not Regulation (EU) 2023/1542 as also proposed by the Commission.",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": null,
+  "next_steps": [
+   {
+    "date": "2026-12-07",
+    "text": "ENVI Members will vote on the provisional agreement reached on 1 December 2026.",
+    "source_url": "https://www.europarl.europa.eu/committees/en/product/product-details/20261203CAN80051",
+    "status": "expected"
+   }
+  ],
+  "key_dates": [
+   {
+    "date": "2026-12-01",
+    "text": "Provisional agreement reached between the Parliament, the Council and the Commission.",
+    "source_url": "https://www.europarl.europa.eu/committees/en/product/product-details/20261203CAN80051"
+   },
+   {
+    "date": "2032-01-01",
+    "text": "Suspension to apply until 1 January 2032.",
+    "source_url": "https://www.europarl.europa.eu/committees/en/product/product-details/20261203CAN80051"
+   }
+  ],
+  "interpretation": "For brand owners placing small volumes of packaging in another Member State, the agreed suspension could reduce the need to appoint an authorised representative until 1 January 2032. Recyclers and converters are unlikely to see direct changes from this procedural measure."
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-07-001",
+ "issue": "2026-12-07-issue-004"
+}

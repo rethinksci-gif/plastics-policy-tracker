@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-07-004",
+ "created": "2026-12-07",
+ "snapshot_id": "2026-12-07/govuk-search-e802681597",
+ "source_id": "govuk-search",
+ "source_url": "https://www.gov.uk/government/publications/confirmed-fees-2026-to-2027-extended-producer-responsibility-for-packaging",
+ "source_trust": "official",
+ "title": "Confirmed fees 2026 to 2027: Extended producer responsibility for packaging - GOV.UK",
+ "triage": {
+  "relevance": 0.9,
+  "dossier_id": "uk-pepr",
+  "new_dossier_suggestion": null,
+  "category": "fee-or-tax",
+  "reason": "PackUK/DEFRA published confirmed 2026-27 packaging waste disposal fees for large producers obligated under UK packaging EPR on 25 November 2026, a concrete fee update within the last 60 days."
+ },
+ "draft": {
+  "dossier_id": "uk-pepr",
+  "date": "2026-11-25",
+  "summary": "The guidance 'Confirmed fees 2026 to 2027: Extended producer responsibility for packaging', published by PackUK and the Department for Environment, Food & Rural Affairs, sets out the 2026 to 2027 packaging waste disposal fees charged to large producers obligated under EPR for packaging. The page was updated on 25 November 2026 to the confirmed 2026 to 2027 fees.",
+  "source_url": "https://www.gov.uk/government/publications/confirmed-fees-2026-to-2027-extended-producer-responsibility-for-packaging",
+  "source_quote": "Waste disposal fees for 2026 to 2027 that will be charged to large producers obligated under extended producer responsibility (EPR) for packaging.",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": null,
+  "next_steps": [],
+  "key_dates": [
+   {
+    "date": "2026-11-25",
+    "text": "Page updated to the confirmed 2026 to 2027 packaging waste disposal fees.",
+    "source_url": "https://www.gov.uk/government/publications/confirmed-fees-2026-to-2027-extended-producer-responsibility-for-packaging"
+   },
+   {
+    "date": "2025-12-16",
+    "text": "Guidance first published.",
+    "source_url": "https://www.gov.uk/government/publications/confirmed-fees-2026-to-2027-extended-producer-responsibility-for-packaging"
+   }
+  ],
+  "interpretation": "Obligated large producers now have confirmed fee levels for 2026 to 2027 to budget against."
+ },
+ "status": "published",
+ "review_id": "2026-12-07-004",
+ "issue": "2026-12-07-issue-004"
+}

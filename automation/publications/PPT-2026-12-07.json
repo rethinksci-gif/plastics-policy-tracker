@@ -1,0 +1,21 @@
+{
+  "id": "PPT-2026-12-07",
+  "file": "issues/2026-12-07-issue-004.md",
+  "sha256": "d220322885b8aed0df9c95c53a323382a0c66d6988b011d20140673f88b39869",
+  "items": [
+    {
+      "id": "2026-12-07-003",
+      "status": "VERIFIED",
+      "reasons": [],
+      "source_url": "https://environment.ec.europa.eu/strategy/circular-economy_en",
+      "review": "reviews/items/2026-12-07-003.json"
+    },
+    {
+      "id": "2026-12-07-004",
+      "status": "VERIFIED",
+      "reasons": [],
+      "source_url": "https://www.gov.uk/government/publications/confirmed-fees-2026-to-2027-extended-producer-responsibility-for-packaging",
+      "review": "reviews/items/2026-12-07-004.json"
+    }
+  ]
+}
