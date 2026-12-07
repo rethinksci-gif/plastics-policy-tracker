@@ -2,7 +2,7 @@
   "checked_at": "2026-12-07T16:59:26.398268+00:00",
   "status": "publish",
   "last_publication": "2026-12-07-issue-004",
-  "last_successful_check": "2026-12-07T17:07:05.404279+00:00",
+  "last_successful_check": "2026-12-07T17:08:45Z",
   "reasons": [],
   "collection": {
     "new": [
@@ -22,5 +22,9 @@
       "unep-inc": "HTTPStatusError: HTTP 403 (empty=False)"
     }
   },
-  "pending_snapshots": []
+  "pending_snapshots": [],
+  "deployment_status": "confirmed",
+  "confirmed_revision": "f822c590f9a59c3b80cfea545d07ab04c3d90766",
+  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/47874844772",
+  "last_confirmed_publication": "2026-12-07-issue-004"
 }
