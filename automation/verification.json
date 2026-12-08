@@ -528,5 +528,24 @@
     "source_url": "https://std.samr.gov.cn/gb/search/gbQueryPage?searchText=%E5%86%8D%E7%94%9F%E5%A1%91%E6%96%99&sortOrder=desc&pageSize=20&pageNumber=1",
     "reasons": [],
     "review": null
+  },
+  {
+    "id": "2026-12-08-001",
+    "status": "QUARANTINED",
+    "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)",
+    "reasons": [
+      "quoted evidence absent from current original source",
+      "L3 reviewer: supported (confidence 0.78); "
+    ],
+    "review": "reviews/items/2026-12-08-001.json"
+  },
+  {
+    "id": "2026-12-08-002",
+    "status": "QUARANTINED",
+    "source_url": "https://www.gov.uk/guidance/packaging-waste-protocols-and-aaigs-for-reprocessors-and-exporters",
+    "reasons": [
+      "L3 reviewer: partially_supported (confidence 0.62); The summary says reprocessors and exporters 'may use' the national protocols, but the source states national protocols are mandatory for the specific material and grade ('If there is a national protocol in place you must use it for that specific material and grade. You cannot apply for a site-specific protocol or use your own sampling methodology.'). Only AAIGs and site-specific protocols are optional.; The supplied source_quote only describes the guide's scope (listing protocols, AAIGs and other methods); it does not itself support the Schedule 8 paragraph 22 definition or the 0.15% baling wire deduction, which appear elsewhere in the document.; Minor: the phrase 'may use to calculate the recyclable proportion' slightly blurs the distinction between the mandatory national protocols and the optional AAIG/site-specific routes set out in the source."
+    ],
+    "review": "reviews/items/2026-12-08-002.json"
   }
 ]

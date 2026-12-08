@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-08-002",
+ "created": "2026-12-08",
+ "snapshot_id": "2026-12-08/govuk-search-46dc007eda",
+ "source_id": "govuk-search",
+ "source_url": "https://www.gov.uk/guidance/packaging-waste-protocols-and-aaigs-for-reprocessors-and-exporters",
+ "source_trust": "official",
+ "title": "Packaging waste protocols and AAIGs for reprocessors and exporters - GOV.UK",
+ "triage": {
+  "relevance": 0.85,
+  "dossier_id": "uk-pepr",
+  "new_dossier_suggestion": null,
+  "category": "guidance",
+  "reason": "New GOV.UK guidance sets mandatory national protocols and agency-agreed industry grades for calculating packaging waste content under the UK packaging EPR Regulations 2024."
+ },
+ "draft": {
+  "dossier_id": "uk-pepr",
+  "date": "2026-12-08",
+  "summary": "Guidance published on 8 December 2026 sets out the national protocols, agency agreed industry grades (AAIGs) and site-specific protocols that reprocessors and exporters may use to calculate the recyclable proportion of packaging waste. It states that packaging waste content refers to the recyclable proportion as defined in Schedule 8 paragraph 22 of the Producer Responsibility Obligations (Packaging and Packaging Waste) Regulations 2024, and that operators can apply a 0.15% weight deduction for baling wire by selecting an option in their summary log.",
+  "source_url": "https://www.gov.uk/guidance/packaging-waste-protocols-and-aaigs-for-reprocessors-and-exporters",
+  "source_quote": "This guide lists the types of protocols available and applicable materials and grades. It also lists the agency agreed industry grades (AAIGs) that are available to use and explains the options you have to use other methods.",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": null,
+  "next_steps": [],
+  "key_dates": [
+   {
+    "date": "2026-12-08",
+    "text": "Guidance on packaging waste protocols and AAIGs for reprocessors and exporters published.",
+    "source_url": "https://www.gov.uk/guidance/packaging-waste-protocols-and-aaigs-for-reprocessors-and-exporters"
+   }
+  ],
+  "interpretation": "Reprocessors and exporters must state in their sampling and inspection plan which protocol they use for each material when applying for registration, so checking grade specifications and EN 643 classifications early may avoid delays. The 0.15% baling wire deduction, applicable to any material, may simplify claims on baled loads."
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-08-002",
+ "issue": null
+}

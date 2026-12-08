@@ -1,0 +1,99 @@
+{
+ "review_id": "2026-12-08-002",
+ "candidate_id": "2026-12-08-002",
+ "dossier_id": "uk-pepr",
+ "created": "2026-12-08T16:44:12.389039Z",
+ "impact": "high",
+ "checks": [
+  {
+   "layer": 1,
+   "name": "schema",
+   "passed": true,
+   "severity": "info",
+   "detail": "valid"
+  },
+  {
+   "layer": 1,
+   "name": "trusted-domain",
+   "passed": true,
+   "severity": "info",
+   "detail": "domain trust: official"
+  },
+  {
+   "layer": 1,
+   "name": "safe-markdown",
+   "passed": true,
+   "severity": "info",
+   "detail": "plain prose"
+  },
+  {
+   "layer": 1,
+   "name": "url-200",
+   "passed": true,
+   "severity": "info",
+   "detail": "HTTP 200"
+  },
+  {
+   "layer": 1,
+   "name": "event-date",
+   "passed": true,
+   "severity": "info",
+   "detail": "2026-12-08 <= today 2026-12-08"
+  },
+  {
+   "layer": 1,
+   "name": "event-age",
+   "passed": true,
+   "severity": "info",
+   "detail": "event 2026-12-08 is 0 days before detection on 2026-12-08 (limit 60)"
+  },
+  {
+   "layer": 1,
+   "name": "stage-transition",
+   "passed": true,
+   "severity": "info",
+   "detail": "no stage change"
+  },
+  {
+   "layer": 1,
+   "name": "duplicate",
+   "passed": true,
+   "severity": "info",
+   "detail": "no duplicate"
+  },
+  {
+   "layer": 2,
+   "name": "quote-provenance",
+   "passed": true,
+   "severity": "info",
+   "detail": "verbatim quote found in snapshot"
+  }
+ ],
+ "llm_review": {
+  "verdict": "partially_supported",
+  "confidence": 0.62,
+  "checks": {
+   "quote_supports_summary": false,
+   "dates_match": true,
+   "numbers_match": true,
+   "bodies_match": true,
+   "references_match": true,
+   "no_exaggeration": true,
+   "stage_supported": true,
+   "next_steps_supported": true,
+   "translation_faithful": true
+  },
+  "issues": [
+   "The summary says reprocessors and exporters 'may use' the national protocols, but the source states national protocols are mandatory for the specific material and grade ('If there is a national protocol in place you must use it for that specific material and grade. You cannot apply for a site-specific protocol or use your own sampling methodology.'). Only AAIGs and site-specific protocols are optional.",
+   "The supplied source_quote only describes the guide's scope (listing protocols, AAIGs and other methods); it does not itself support the Schedule 8 paragraph 22 definition or the 0.15% baling wire deduction, which appear elsewhere in the document.",
+   "Minor: the phrase 'may use to calculate the recyclable proportion' slightly blurs the distinction between the mandatory national protocols and the optional AAIG/site-specific routes set out in the source."
+  ]
+ },
+ "model": "deepseek-flash",
+ "confirm_review": null,
+ "confirm_model": null,
+ "outcome": "quarantined",
+ "reasons": [
+  "L3 reviewer: partially_supported (confidence 0.62); The summary says reprocessors and exporters 'may use' the national protocols, but the source states national protocols are mandatory for the specific material and grade ('If there is a national protocol in place you must use it for that specific material and grade. You cannot apply for a site-specific protocol or use your own sampling methodology.'). Only AAIGs and site-specific protocols are optional.; The supplied source_quote only describes the guide's scope (listing protocols, AAIGs and other methods); it does not itself support the Schedule 8 paragraph 22 definition or the 0.15% baling wire deduction, which appear elsewhere in the document.; Minor: the phrase 'may use to calculate the recyclable proportion' slightly blurs the distinction between the mandatory national protocols and the optional AAIG/site-specific routes set out in the source."
+ ]
+}
