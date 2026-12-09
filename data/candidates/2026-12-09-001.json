@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-09-001",
+ "created": "2026-12-09",
+ "snapshot_id": "2026-12-09/ep-envi-53770ef974",
+ "source_id": "ep-envi",
+ "source_url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0266-ERR01_EN.pdf",
+ "source_trust": "official",
+ "title": "ADDENDUM on the proposal for a regulation of the European Parliament and of the Council suspending the application of the rules on the appointment of an authorised representative for extended producer responsibility for batteries and waste batteries and packaging and packaging waste (COM(2025)0982 ; C10-0335/2025 ; 2025/0395(COD)) - A10-0266/2026(ERR01)",
+ "triage": {
+  "relevance": 0.65,
+  "dossier_id": "eu-ppwr",
+  "new_dossier_suggestion": null,
+  "category": "legislative-step",
+  "reason": "ENVI committee addendum to its report on the 2025 proposal to suspend the PPWR (and batteries) EPR authorised-representative appointment rules is a concrete parliamentary step in an ongoing legislative procedure dated today."
+ },
+ "draft": null,
+ "status": "discarded",
+ "review_id": null,
+ "issue": null
+}

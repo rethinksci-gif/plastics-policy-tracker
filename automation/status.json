@@ -1,24 +1,23 @@
 {
-  "checked_at": "2026-12-08T16:42:51.510101+00:00",
+  "checked_at": "2026-12-09T18:57:32.079824+00:00",
   "status": "skip",
   "last_publication": "2026-12-07-issue-004",
-  "last_successful_check": "2026-12-08T16:45:07Z",
+  "last_successful_check": "2026-12-09T18:58:59.881123+00:00",
   "reasons": [
     "edition already published in this window"
   ],
   "collection": {
     "new": [
-      "2026-12-08/oeil-procurement-f649d3d4d2",
-      "2026-12-08/dg-env-news-7810d218c2",
-      "2026-12-08/govuk-search-6fe0762695",
-      "2026-12-08/govuk-search-46dc007eda"
+      "2026-12-09/oeil-procurement-6aa364a590",
+      "2026-12-09/ep-envi-53770ef974",
+      "2026-12-09/dg-env-news-253b09470e",
+      "2026-12-09/cn-mee-9f8f6843e3"
     ],
-    "unchanged": 109,
-    "errors": {}
+    "unchanged": 108,
+    "errors": {
+      "unep-inc": "HTTPStatusError: HTTP 403 (empty=False)",
+      "it-gazzetta": "ConnectTimeout: timed out"
+    }
   },
-  "pending_snapshots": [],
-  "deployment_status": "confirmed",
-  "confirmed_revision": "70dfa62bfeb55685025a014d9ea6e4196d8702bd",
-  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/48109666586",
-  "last_confirmed_publication": "2026-12-07-issue-004"
+  "pending_snapshots": []
 }

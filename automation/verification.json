@@ -547,5 +547,12 @@
       "L3 reviewer: partially_supported (confidence 0.62); The summary says reprocessors and exporters 'may use' the national protocols, but the source states national protocols are mandatory for the specific material and grade ('If there is a national protocol in place you must use it for that specific material and grade. You cannot apply for a site-specific protocol or use your own sampling methodology.'). Only AAIGs and site-specific protocols are optional.; The supplied source_quote only describes the guide's scope (listing protocols, AAIGs and other methods); it does not itself support the Schedule 8 paragraph 22 definition or the 0.15% baling wire deduction, which appear elsewhere in the document.; Minor: the phrase 'may use to calculate the recyclable proportion' slightly blurs the distinction between the mandatory national protocols and the optional AAIG/site-specific routes set out in the source."
     ],
     "review": "reviews/items/2026-12-08-002.json"
+  },
+  {
+    "id": "2026-12-09-001",
+    "status": "REJECTED",
+    "source_url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0266-ERR01_EN.pdf",
+    "reasons": [],
+    "review": null
   }
 ]
