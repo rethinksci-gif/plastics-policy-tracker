@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-10-001",
+ "created": "2026-12-10",
+ "snapshot_id": "2026-12-10/oeil-omnibus-epr-reps-ppwr-1d6e18e3d2",
+ "source_id": "oeil-omnibus-epr-reps-ppwr",
+ "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0397(COD)",
+ "source_trust": "official",
+ "title": "Procedure File: 2025/0397(COD) | Legislative Observatory | European Parliament",
+ "triage": {
+  "relevance": 0.68,
+  "dossier_id": "eu-ppwr",
+  "new_dossier_suggestion": null,
+  "category": "legislative-step",
+  "reason": "Procedure file shows the committee report on Omnibus VIII (COM(2025)0981), which suspends EPR authorised-representative requirements affecting packaging, was tabled for plenary on 04/12/2026 with a plenary vote scheduled for 15/12/2026 — a concrete new legislative step within the last 60 days."
+ },
+ "draft": null,
+ "status": "discarded",
+ "review_id": null,
+ "issue": null
+}

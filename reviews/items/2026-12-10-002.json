@@ -1,0 +1,80 @@
+{
+ "review_id": "2026-12-10-002",
+ "candidate_id": "2026-12-10-002",
+ "dossier_id": "eu-public-procurement",
+ "created": "2026-12-10T20:54:06.025505Z",
+ "impact": "medium",
+ "checks": [
+  {
+   "layer": 1,
+   "name": "schema",
+   "passed": true,
+   "severity": "info",
+   "detail": "valid"
+  },
+  {
+   "layer": 1,
+   "name": "trusted-domain",
+   "passed": true,
+   "severity": "info",
+   "detail": "domain trust: official"
+  },
+  {
+   "layer": 1,
+   "name": "safe-markdown",
+   "passed": true,
+   "severity": "info",
+   "detail": "plain prose"
+  },
+  {
+   "layer": 1,
+   "name": "url-200",
+   "passed": true,
+   "severity": "info",
+   "detail": "HTTP 200"
+  },
+  {
+   "layer": 1,
+   "name": "event-date",
+   "passed": true,
+   "severity": "info",
+   "detail": "2026-11-11 <= today 2026-12-10"
+  },
+  {
+   "layer": 1,
+   "name": "event-age",
+   "passed": true,
+   "severity": "info",
+   "detail": "event 2026-11-11 is 29 days before detection on 2026-12-10 (limit 60)"
+  },
+  {
+   "layer": 1,
+   "name": "stage-transition",
+   "passed": true,
+   "severity": "info",
+   "detail": "proposal -> parliament-council"
+  },
+  {
+   "layer": 1,
+   "name": "duplicate",
+   "passed": true,
+   "severity": "info",
+   "detail": "no duplicate"
+  },
+  {
+   "layer": 2,
+   "name": "quote-provenance",
+   "passed": false,
+   "severity": "reject",
+   "detail": "not found in snapshot: '| 09/09/2026 | legislative proposal published | com(2026)0590 | | | | 11/11/2026'"
+  }
+ ],
+ "llm_review": null,
+ "model": null,
+ "confirm_review": null,
+ "confirm_model": null,
+ "outcome": "quarantined",
+ "reasons": [
+  "L2 quote-provenance: not found in snapshot: '| 09/09/2026 | legislative proposal published | com(2026)0590 | | | | 11/11/2026'"
+ ]
+}

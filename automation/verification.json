@@ -554,5 +554,30 @@
     "source_url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0266-ERR01_EN.pdf",
     "reasons": [],
     "review": null
+  },
+  {
+    "id": "2026-12-10-001",
+    "status": "REJECTED",
+    "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0397(COD)",
+    "reasons": [],
+    "review": null
+  },
+  {
+    "id": "2026-12-10-002",
+    "status": "QUARANTINED",
+    "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)",
+    "reasons": [
+      "L2 quote-provenance: not found in snapshot: '| 09/09/2026 | legislative proposal published | com(2026)0590 | | | | 11/11/2026'"
+    ],
+    "review": "reviews/items/2026-12-10-002.json"
+  },
+  {
+    "id": "2026-12-10-003",
+    "status": "QUARANTINED",
+    "source_url": "https://www.europarl.europa.eu/committees/en/product/product-details/20261203CAN80051",
+    "reasons": [
+      "L1 url-200: HTTP 202"
+    ],
+    "review": "reviews/items/2026-12-10-003.json"
   }
 ]

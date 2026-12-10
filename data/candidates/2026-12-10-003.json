@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-10-003",
+ "created": "2026-12-10",
+ "snapshot_id": "2026-12-10/ep-envi-8ace6bf77c",
+ "source_id": "ep-envi",
+ "source_url": "https://www.europarl.europa.eu/committees/en/product/product-details/20261203CAN80051",
+ "source_trust": "official",
+ "title": "Highlights - Vote on the outcome of negotiations on Extended Producer Responsibility - Committee on the Environment, Public Health and Food Safety",
+ "triage": {
+  "relevance": 0.88,
+  "dossier_id": "eu-ppwr",
+  "new_dossier_suggestion": null,
+  "category": "legislative-step",
+  "reason": "ENVI committee voted in December 2026 on the agreed outcome of interinstitutional negotiations to amend PPWR (Regulation (EU) 2025/40) by temporarily suspending EPR obligations for micro-enterprises and small packaging placers until 1 January 2032, with faster entry into force."
+ },
+ "draft": {
+  "dossier_id": "eu-ppwr",
+  "date": "2026-12-07",
+  "summary": "The European Parliament's Committee on the Environment, Public Health and Food Safety voted on the outcome of negotiations on extended producer responsibility rules for packaging. The agreed text would exempt companies established in a Member State that make available less than one ton of packaging on the territory of another Member State per year. The suspension would apply until 1 January 2032.",
+  "source_url": "https://www.europarl.europa.eu/committees/en/product/product-details/20261203CAN80051",
+  "source_quote": "The agreement proposes exempting companies established in a Member State and making available less than one ton of packaging on the territory of another Member State per year. Member States may also decide to exempt companies placing more than one ton of packaging on their territory, provided that they demonstrate that they are micro-enterprises. The suspension will apply until 1 January 2032.",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": null,
+  "next_steps": [],
+  "key_dates": [
+   {
+    "date": "2032-01-01",
+    "text": "The suspension of the extended producer responsibility requirement applies until this date.",
+    "source_url": "https://www.europarl.europa.eu/committees/en/product/product-details/20261203CAN80051"
+   }
+  ],
+  "interpretation": "Producers placing small volumes of packaging in other Member States would not need to appoint an authorised representative while the suspension runs, although a Member State may still require one where it finds an EPR obligation breached. What applies from 1 January 2032 is left to the Circular Economy Act."
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-10-003",
+ "issue": null
+}
