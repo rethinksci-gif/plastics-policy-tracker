@@ -1,0 +1,99 @@
+{
+ "review_id": "2026-12-11-001",
+ "candidate_id": "2026-12-11-001",
+ "dossier_id": "uk-pepr",
+ "created": "2026-12-11T21:59:32.342236Z",
+ "impact": "high",
+ "checks": [
+  {
+   "layer": 1,
+   "name": "schema",
+   "passed": true,
+   "severity": "info",
+   "detail": "valid"
+  },
+  {
+   "layer": 1,
+   "name": "trusted-domain",
+   "passed": true,
+   "severity": "info",
+   "detail": "domain trust: official"
+  },
+  {
+   "layer": 1,
+   "name": "safe-markdown",
+   "passed": true,
+   "severity": "info",
+   "detail": "plain prose"
+  },
+  {
+   "layer": 1,
+   "name": "url-200",
+   "passed": true,
+   "severity": "info",
+   "detail": "HTTP 200"
+  },
+  {
+   "layer": 1,
+   "name": "event-date",
+   "passed": true,
+   "severity": "info",
+   "detail": "2026-12-11 <= today 2026-12-11"
+  },
+  {
+   "layer": 1,
+   "name": "event-age",
+   "passed": true,
+   "severity": "info",
+   "detail": "event 2026-12-11 is 0 days before detection on 2026-12-11 (limit 60)"
+  },
+  {
+   "layer": 1,
+   "name": "stage-transition",
+   "passed": true,
+   "severity": "info",
+   "detail": "no stage change"
+  },
+  {
+   "layer": 1,
+   "name": "duplicate",
+   "passed": true,
+   "severity": "info",
+   "detail": "no duplicate"
+  },
+  {
+   "layer": 2,
+   "name": "quote-provenance",
+   "passed": true,
+   "severity": "info",
+   "detail": "verbatim quote found in snapshot"
+  }
+ ],
+ "llm_review": {
+  "verdict": "partially_supported",
+  "confidence": 0.9,
+  "checks": {
+   "quote_supports_summary": true,
+   "dates_match": false,
+   "numbers_match": true,
+   "bodies_match": true,
+   "references_match": true,
+   "no_exaggeration": false,
+   "stage_supported": true,
+   "next_steps_supported": true,
+   "translation_faithful": true
+  },
+  "issues": [
+   "The summary says the guidance was 'published on 11 December 2026', but the source shows 'Published: 11 November 2025' and 'Last updated: 11 December 2026'. The date is an update date, not the publication date.",
+   "The interpretation states that reprocessors and exporters will need to 'upload at least monthly', but the source requires monthly updates only for operators with accredited materials; registered-only operators must update at least quarterly. This overstates the obligation for registered-only operators.",
+   "The interpretation's reference to load-level records is not universal: accredited operators must report each load as a separate line, but registered-only operators may aggregate data within the allowed reporting period."
+  ]
+ },
+ "model": "deepseek-flash",
+ "confirm_review": null,
+ "confirm_model": null,
+ "outcome": "quarantined",
+ "reasons": [
+  "L3 reviewer: partially_supported (confidence 0.90); The summary says the guidance was 'published on 11 December 2026', but the source shows 'Published: 11 November 2025' and 'Last updated: 11 December 2026'. The date is an update date, not the publication date.; The interpretation states that reprocessors and exporters will need to 'upload at least monthly', but the source requires monthly updates only for operators with accredited materials; registered-only operators must update at least quarterly. This overstates the obligation for registered-only operators.; The interpretation's reference to load-level records is not universal: accredited operators must report each load as a separate line, but registered-only operators may aggregate data within the allowed reporting period."
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-11-002",
+ "created": "2026-12-11",
+ "snapshot_id": "2026-12-11/govuk-search-066a6ab2eb",
+ "source_id": "govuk-search",
+ "source_url": "https://www.gov.uk/guidance/how-to-register-for-epr-for-packaging-as-a-large-producer--2",
+ "source_trust": "official",
+ "title": "How to register for EPR for packaging as a large producer - GOV.UK",
+ "triage": {
+  "relevance": 0.8,
+  "dossier_id": "uk-pepr",
+  "new_dossier_suggestion": null,
+  "category": "guidance",
+  "reason": "GOV.UK published updated official guidance for large producers registering under UK packaging EPR, including 2027 registration deadlines and fee amounts."
+ },
+ "draft": {
+  "dossier_id": "uk-pepr",
+  "date": "2026-12-11",
+  "summary": "The guidance 'How to register for EPR for packaging as a large producer' states that large producers must register and pay a registration fee each year, and that for 2027 the fee is £2,842 for direct registration with an environmental regulator or £1,803 through a compliance scheme.",
+  "source_url": "https://www.gov.uk/guidance/how-to-register-for-epr-for-packaging-as-a-large-producer--2",
+  "source_quote": "You must register and pay a registration fee each year. For large producers to register for 2027, the fee is:\n- £2,842 if you register directly with your environmental regulator\n- £1,803 if you register through a compliance scheme",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": null,
+  "next_steps": [],
+  "key_dates": [
+   {
+    "date": "2026-10-01",
+    "text": "Deadline for large producers to have submitted their application to register for 2027.",
+    "source_url": "https://www.gov.uk/guidance/how-to-register-for-epr-for-packaging-as-a-large-producer--2"
+   },
+   {
+    "date": "2027-04-01",
+    "text": "Deadline for producers whose only packaging activity is selling filled packaging directly to an end user to submit their application to register for 2027.",
+    "source_url": "https://www.gov.uk/guidance/how-to-register-for-epr-for-packaging-as-a-large-producer--2"
+   }
+  ],
+  "interpretation": "Brand owners and converters that are large producers may need to budget for the 2027 registration fee and decide whether to register directly or through a compliance scheme."
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-11-002",
+ "issue": null
+}

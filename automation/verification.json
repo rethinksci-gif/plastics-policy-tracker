@@ -579,5 +579,23 @@
       "L1 url-200: HTTP 202"
     ],
     "review": "reviews/items/2026-12-10-003.json"
+  },
+  {
+    "id": "2026-12-11-001",
+    "status": "QUARANTINED",
+    "source_url": "https://www.gov.uk/guidance/summary-logs-for-uk-packaging-waste-an-overview",
+    "reasons": [
+      "L3 reviewer: partially_supported (confidence 0.90); The summary says the guidance was 'published on 11 December 2026', but the source shows 'Published: 11 November 2025' and 'Last updated: 11 December 2026'. The date is an update date, not the publication date.; The interpretation states that reprocessors and exporters will need to 'upload at least monthly', but the source requires monthly updates only for operators with accredited materials; registered-only operators must update at least quarterly. This overstates the obligation for registered-only operators.; The interpretation's reference to load-level records is not universal: accredited operators must report each load as a separate line, but registered-only operators may aggregate data within the allowed reporting period."
+    ],
+    "review": "reviews/items/2026-12-11-001.json"
+  },
+  {
+    "id": "2026-12-11-002",
+    "status": "QUARANTINED",
+    "source_url": "https://www.gov.uk/guidance/how-to-register-for-epr-for-packaging-as-a-large-producer--2",
+    "reasons": [
+      "quoted evidence absent from current original source"
+    ],
+    "review": "reviews/items/2026-12-11-002.json"
   }
 ]

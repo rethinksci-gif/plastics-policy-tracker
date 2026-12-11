@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-11-001",
+ "created": "2026-12-11",
+ "snapshot_id": "2026-12-11/govuk-search-49c5dd7c7b",
+ "source_id": "govuk-search",
+ "source_url": "https://www.gov.uk/guidance/summary-logs-for-uk-packaging-waste-an-overview",
+ "source_trust": "official",
+ "title": "Summary logs for UK packaging waste: an overview - GOV.UK",
+ "triage": {
+  "relevance": 0.6,
+  "dossier_id": "uk-pepr",
+  "new_dossier_suggestion": null,
+  "category": "guidance",
+  "reason": "Newly published GOV.UK guidance sets out mandatory summary log record-keeping and monthly/quarterly reporting duties (first submission due 21 February 2027) that are a condition of registration and accreditation under the UK packaging EPR Regulations 2024."
+ },
+ "draft": {
+  "dossier_id": "uk-pepr",
+  "date": "2026-12-11",
+  "summary": "GOV.UK guidance published on 11 December 2026 states that reprocessors and exporters need to use summary logs to record data about UK packaging waste received or exported for recycling, completing a summary log spreadsheet for each registration or accreditation held.",
+  "source_url": "https://www.gov.uk/guidance/summary-logs-for-uk-packaging-waste-an-overview",
+  "source_quote": "Reprocessors and exporters need to use summary logs to record data about UK packaging waste received or exported for recycling. Summary logs are spreadsheets that you need to complete for each registration or accreditation that you hold.",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": null,
+  "next_steps": [
+   {
+    "date": "2027-02-21",
+    "text": "Accredited operators first need to submit a summary log by 21 February 2027, including the data for January 2027.",
+    "source_url": "https://www.gov.uk/guidance/summary-logs-for-uk-packaging-waste-an-overview",
+    "status": "expected"
+   }
+  ],
+  "key_dates": [
+   {
+    "date": "2027-02-21",
+    "text": "Deadline for the first monthly summary log submission by accredited operators, covering January 2027 data.",
+    "source_url": "https://www.gov.uk/guidance/summary-logs-for-uk-packaging-waste-an-overview"
+   }
+  ],
+  "interpretation": "Reprocessors and exporters will need data systems that let them add load-level records to a single spreadsheet through the year and upload at least monthly, since the waste balance used to issue PRNs and PERNs is calculated from these logs."
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-11-001",
+ "issue": null
+}
