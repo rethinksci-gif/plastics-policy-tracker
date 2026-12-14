@@ -1,21 +1,26 @@
 {
-  "checked_at": "2026-12-13T19:55:39.128523+00:00",
+  "checked_at": "2026-12-14T22:37:39.508891+00:00",
   "status": "skip",
   "last_publication": "2026-12-07-issue-004",
-  "last_successful_check": "2026-12-13T20:02:32Z",
+  "last_successful_check": "2026-12-14T22:39:27.139061+00:00",
   "reasons": [
     "edition already published in this window"
   ],
   "collection": {
     "new": [
-      "2026-12-13/eu-have-your-say-64d87676f5"
+      "2026-12-14/oeil-iaa-4df734da81",
+      "2026-12-14/oeil-procurement-cbe914c548",
+      "2026-12-14/dg-env-news-466ce43c29",
+      "2026-12-14/dg-env-circular-a16d24860a",
+      "2026-12-14/dg-env-waste-shipments-5df57c4fed",
+      "2026-12-14/efsa-65a08a993b",
+      "2026-12-14/us-md-sb901-99c63af723",
+      "2026-12-14/de-zsvr-623fb70246",
+      "2026-12-14/cn-mee-538bed9b87",
+      "2026-12-14/pre-news-74126f2691"
     ],
-    "unchanged": 115,
+    "unchanged": 127,
     "errors": {}
   },
-  "pending_snapshots": [],
-  "deployment_status": "confirmed",
-  "confirmed_revision": "5bc076fb3d0b5e502e816bd1b77d5dc5605360a1",
-  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/49156403494",
-  "last_confirmed_publication": "2026-12-07-issue-004"
+  "pending_snapshots": []
 }
