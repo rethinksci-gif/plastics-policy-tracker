@@ -371,3 +371,33 @@ h2.month { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.07em
   .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .glance > div:nth-child(5):not(.next) { grid-column: 1 / -1; border-right: 0; }
 }
+
+/* Research directory */
+a.rs-directory {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  box-sizing: border-box;
+  width: min(1100px, 90%);
+  margin: 40px auto 16px;
+  padding: 18px 20px;
+  background: color-mix(in srgb, currentColor 5%, transparent);
+  border-inline-start: 3px solid currentColor;
+  color: inherit;
+  font: 500 14px/1.5 system-ui, sans-serif;
+  text-decoration: none;
+}
+a.rs-directory strong { font-size: 17px; letter-spacing: -.03em; }
+a.rs-directory:hover > span, a.rs-directory:focus-visible > span {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+a.rs-directory:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media print { a.rs-directory { display: none; } }
+@media (max-width: 600px) {
+  .hero .btn-row { display: grid; gap: 10px; }
+  .hero .btn-row .btn { justify-content: center; min-height: 46px; }
+  header button, header nav a { min-height: 44px; }
+}
