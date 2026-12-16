@@ -1,0 +1,98 @@
+{
+ "review_id": "2026-12-16-004",
+ "candidate_id": "2026-12-16-004",
+ "dossier_id": "eu-plastics-end-of-waste",
+ "created": "2026-12-16T15:59:33.885970Z",
+ "impact": "high",
+ "checks": [
+  {
+   "layer": 1,
+   "name": "schema",
+   "passed": true,
+   "severity": "info",
+   "detail": "valid"
+  },
+  {
+   "layer": 1,
+   "name": "trusted-domain",
+   "passed": true,
+   "severity": "info",
+   "detail": "domain trust: official"
+  },
+  {
+   "layer": 1,
+   "name": "safe-markdown",
+   "passed": true,
+   "severity": "info",
+   "detail": "plain prose"
+  },
+  {
+   "layer": 1,
+   "name": "url-200",
+   "passed": true,
+   "severity": "info",
+   "detail": "HTTP 200"
+  },
+  {
+   "layer": 1,
+   "name": "event-date",
+   "passed": true,
+   "severity": "info",
+   "detail": "2026-12-15 <= today 2026-12-16"
+  },
+  {
+   "layer": 1,
+   "name": "event-age",
+   "passed": true,
+   "severity": "info",
+   "detail": "event 2026-12-15 is 1 days before detection on 2026-12-16 (limit 60)"
+  },
+  {
+   "layer": 1,
+   "name": "stage-transition",
+   "passed": false,
+   "severity": "flag",
+   "detail": "consultation -> adopted: skips 4 stages"
+  },
+  {
+   "layer": 1,
+   "name": "duplicate",
+   "passed": true,
+   "severity": "info",
+   "detail": "no duplicate"
+  },
+  {
+   "layer": 2,
+   "name": "quote-provenance",
+   "passed": true,
+   "severity": "info",
+   "detail": "verbatim quote found in snapshot"
+  }
+ ],
+ "llm_review": {
+  "verdict": "partially_supported",
+  "confidence": 0.6,
+  "checks": {
+   "quote_supports_summary": true,
+   "dates_match": true,
+   "numbers_match": true,
+   "bodies_match": true,
+   "references_match": true,
+   "no_exaggeration": false,
+   "stage_supported": true,
+   "next_steps_supported": true,
+   "translation_faithful": true
+  },
+  "issues": [
+   "The interpretation states producers will need a quality management system 'verified ... before the regulation applies from 1 July 2027'. The source (Article 5(5)) requires verification before the producer is allowed to place plastic recyclate on the Union market, not before the application date; the interpretation implies a pre-1 July 2027 verification deadline that the source does not set.",
+   "Relatedly, the source adds that verification is repeated every three years (Article 5(5)) and that third-country suppliers' systems must also be verified (Article 5(8)); the interpretation's framing of a one-off pre-application verification is incomplete/slightly inaccurate, though this is analysis rather than the summary itself."
+  ]
+ },
+ "model": "deepseek-flash",
+ "confirm_review": null,
+ "confirm_model": null,
+ "outcome": "quarantined",
+ "reasons": [
+  "L3 reviewer: partially_supported (confidence 0.60); The interpretation states producers will need a quality management system 'verified ... before the regulation applies from 1 July 2027'. The source (Article 5(5)) requires verification before the producer is allowed to place plastic recyclate on the Union market, not before the application date; the interpretation implies a pre-1 July 2027 verification deadline that the source does not set.; Relatedly, the source adds that verification is repeated every three years (Article 5(5)) and that third-country suppliers' systems must also be verified (Article 5(8)); the interpretation's framing of a one-off pre-application verification is incomplete/slightly inaccurate, though this is analysis rather than the summary itself."
+ ]
+}

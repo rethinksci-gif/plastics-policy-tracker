@@ -1,30 +1,29 @@
 {
-  "checked_at": "2026-12-16T01:10:31.279674+00:00",
+  "checked_at": "2026-12-16T15:58:07.463924+00:00",
   "status": "skip",
   "last_publication": "2026-12-07-issue-004",
-  "last_successful_check": "2026-12-16T01:13:49Z",
+  "last_successful_check": "2026-12-16T15:59:33.889967+00:00",
   "reasons": [
     "edition already published in this window"
   ],
   "collection": {
     "new": [
-      "2026-12-16/eu-have-your-say-a5a6dda617",
-      "2026-12-16/oeil-omnibus-epr-reps-ppwr-1e84172b8f",
-      "2026-12-16/oeil-procurement-e593e0c376",
-      "2026-12-16/ep-press-c2306dffe7",
-      "2026-12-16/ep-press-93ce2cbb6e",
-      "2026-12-16/dg-env-news-cebce183ab",
-      "2026-12-16/govuk-search-3af95b25a5",
-      "2026-12-16/cn-mee-11c1d4c7ae"
+      "2026-12-16/eu-cellar-f8ab227373",
+      "2026-12-16/oeil-omnibus-epr-reps-ppwr-eb3fe09198",
+      "2026-12-16/oeil-procurement-2d6d8fd669",
+      "2026-12-16/council-press-8fe35b8783",
+      "2026-12-16/ep-press-801243f50f",
+      "2026-12-16/ep-press-e731b1da82",
+      "2026-12-16/ep-press-fa37b402d6",
+      "2026-12-16/dg-env-news-c39987eded",
+      "2026-12-16/govuk-search-25ef27af54",
+      "2026-12-16/govuk-search-cc32de6898",
+      "2026-12-16/cn-mee-b010d0b532"
     ],
-    "unchanged": 110,
-    "errors": {
-      "unep-inc": "HTTPStatusError: HTTP 403 (empty=False)"
-    }
+    "unchanged": 112,
+    "errors": {}
   },
-  "pending_snapshots": [],
-  "deployment_status": "confirmed",
-  "confirmed_revision": "a08512fda27b83c3ac4d9d322d8b16791e62dd9a",
-  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/49690681739",
-  "last_confirmed_publication": "2026-12-07-issue-004"
+  "pending_snapshots": [
+    "2026-12-16/cn-mee-b010d0b532"
+  ]
 }

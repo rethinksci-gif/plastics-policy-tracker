@@ -631,5 +631,48 @@
       "L1 stage-transition: consultation -> adopted: skips 4 stages"
     ],
     "review": "reviews/items/2026-12-16-003.json"
+  },
+  {
+    "id": "2026-12-16-004",
+    "status": "QUARANTINED",
+    "source_url": "https://publications.europa.eu/resource/celex/32026R2737",
+    "reasons": [
+      "L3 reviewer: partially_supported (confidence 0.60); The interpretation states producers will need a quality management system 'verified ... before the regulation applies from 1 July 2027'. The source (Article 5(5)) requires verification before the producer is allowed to place plastic recyclate on the Union market, not before the application date; the interpretation implies a pre-1 July 2027 verification deadline that the source does not set.; Relatedly, the source adds that verification is repeated every three years (Article 5(5)) and that third-country suppliers' systems must also be verified (Article 5(8)); the interpretation's framing of a one-off pre-application verification is incomplete/slightly inaccurate, though this is analysis rather than the summary itself."
+    ],
+    "review": "reviews/items/2026-12-16-004.json"
+  },
+  {
+    "id": "2026-12-16-005",
+    "status": "REJECTED",
+    "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0397(COD)",
+    "reasons": [],
+    "review": null
+  },
+  {
+    "id": "2026-12-16-006",
+    "status": "QUARANTINED",
+    "source_url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49334/",
+    "reasons": [
+      "L1 url-200: HTTP 202"
+    ],
+    "review": "reviews/items/2026-12-16-006.json"
+  },
+  {
+    "id": "2026-12-16-007",
+    "status": "QUARANTINED",
+    "source_url": "https://environment.ec.europa.eu/news_en",
+    "reasons": [
+      "L1 stage-transition: consultation -> adopted: skips 4 stages"
+    ],
+    "review": "reviews/items/2026-12-16-007.json"
+  },
+  {
+    "id": "2026-12-16-008",
+    "status": "QUARANTINED",
+    "source_url": "https://www.gov.uk/government/publications/assess-packaging-recyclability-recyclability-assessment-methodology-ram-2027",
+    "reasons": [
+      "L3 reviewer: partially_supported (confidence 0.97); The summary says the RAM 2027 guidance was published on 16 December 2026. The source states it was published on 1 July 2026 and last updated on 16 December 2026. The 16 December date is an update date, not a publication date.; Because the summary attributes publication to 16 December 2026, the quoted passage and surrounding source do not fully support the summary as written."
+    ],
+    "review": "reviews/items/2026-12-16-008.json"
   }
 ]

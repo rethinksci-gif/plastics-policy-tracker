@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-16-006",
+ "created": "2026-12-16",
+ "snapshot_id": "2026-12-16/ep-press-e731b1da82",
+ "source_id": "ep-press",
+ "source_url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49334/",
+ "source_trust": "official",
+ "title": "Press release - Simplifying obligations on packaging waste management for small producers",
+ "triage": {
+  "relevance": 0.8,
+  "dossier_id": "eu-ppwr",
+  "new_dossier_suggestion": null,
+  "category": "legislative-step",
+  "reason": "MEPs voted to approve exemptions from packaging waste authorised-representative obligations for small producers, a concrete simplification step under the PPWR framework."
+ },
+ "draft": {
+  "dossier_id": "eu-ppwr",
+  "date": "2026-12-15",
+  "summary": "On Tuesday, MEPs approved exemptions from packaging waste authorised representative rules to benefit small operators within the EU single market.",
+  "source_url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49334/",
+  "source_quote": "On Tuesday, MEPs approved exemptions from packaging waste authorised representative rules to benefit small operators within the EU single market.",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": null,
+  "next_steps": [],
+  "key_dates": [],
+  "interpretation": null
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-16-006",
+ "issue": null
+}

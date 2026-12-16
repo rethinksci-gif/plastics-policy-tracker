@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-16-004",
+ "created": "2026-12-16",
+ "snapshot_id": "2026-12-16/eu-cellar-f8ab227373",
+ "source_id": "eu-cellar",
+ "source_url": "https://publications.europa.eu/resource/celex/32026R2737",
+ "source_trust": "official",
+ "title": "Commission Implementing Regulation (EU) 2026/2737 of 15 December 2026 laying down rules for the application of Directive 2008/98/EC of the European Parliament and of the Council as regards criteria to determine when plastic waste ceases to be waste",
+ "triage": {
+  "relevance": 0.95,
+  "dossier_id": "eu-plastics-end-of-waste",
+  "new_dossier_suggestion": null,
+  "category": "adoption",
+  "reason": "Commission Implementing Regulation (EU) 2026/2737, adopted 15 December 2026 and published in the Official Journal, sets EU-wide end-of-waste criteria for plastic waste, a concrete new legal act with deferred application."
+ },
+ "draft": {
+  "dossier_id": "eu-plastics-end-of-waste",
+  "date": "2026-12-15",
+  "summary": "The European Commission adopted Commission Implementing Regulation (EU) 2026/2737 of 15 December 2026 laying down rules for the application of Directive 2008/98/EC as regards criteria to determine when plastic waste ceases to be waste. The regulation lays down criteria on input plastic, treatment processes and techniques, and product quality in Annex I, and applies from 1 July 2027.",
+  "source_url": "https://publications.europa.eu/resource/celex/32026R2737",
+  "source_quote": "Commission Implementing Regulation (EU) 2026/2737 of 15 December 2026 laying down rules for the application of Directive 2008/98/EC of the European Parliament and of the Council as regards criteria to determine when plastic waste ceases to be waste",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": "adopted",
+  "next_steps": [
+   {
+    "date": "2029-01-01",
+    "text": "The Commission shall assess and, where appropriate, review the regulation at the latest by 1 January 2029.",
+    "source_url": "https://publications.europa.eu/resource/celex/32026R2737",
+    "status": "expected"
+   }
+  ],
+  "key_dates": [
+   {
+    "date": "2027-07-01",
+    "text": "The regulation shall apply from 1 July 2027.",
+    "source_url": "https://publications.europa.eu/resource/celex/32026R2737"
+   },
+   {
+    "date": "2029-01-01",
+    "text": "The Commission shall assess and, where appropriate, review the regulation at the latest by 1 January 2029.",
+    "source_url": "https://publications.europa.eu/resource/celex/32026R2737"
+   }
+  ],
+  "interpretation": "Producers intending to place plastic recyclate on the Union market will need a quality management system verified by a conformity assessment body or an environmental verifier before the regulation applies from 1 July 2027. The foreign materials ceiling of < 1,9 % sits below the 2 % contamination level used for entry B3011 shipments, so operators may need to adjust sorting and quality control to demonstrate compliance."
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-16-004",
+ "issue": null
+}
