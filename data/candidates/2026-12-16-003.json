@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-16-003",
+ "created": "2026-12-16",
+ "snapshot_id": "2026-12-16/dg-env-news-cebce183ab",
+ "source_id": "dg-env-news",
+ "source_url": "https://environment.ec.europa.eu/news_en",
+ "source_trust": "official",
+ "title": "News - European Commission",
+ "triage": {
+  "relevance": 0.85,
+  "dossier_id": "eu-plastics-end-of-waste",
+  "new_dossier_suggestion": null,
+  "category": "adoption",
+  "reason": "The Commission news page dated 15 December 2026 reports the adoption of EU end-of-waste criteria for plastic waste (alongside SUPD recycled-content guidance and the Circular Economy Act proposal), a concrete new legal development in the last 60 days."
+ },
+ "draft": {
+  "dossier_id": "eu-plastics-end-of-waste",
+  "date": "2026-12-15",
+  "summary": "The Commission adopted EU end-of-waste criteria for plastic waste on 15 December 2026. The new rules create legal certainty and provide a harmonised framework for determining when certain plastic waste ceases to be waste.",
+  "source_url": "https://environment.ec.europa.eu/news_en",
+  "source_quote": "15 December 2026\nCommission adopts EU end-of-waste criteria for plastic waste\nThe new rules create legal certainty and provide a harmonised framework for determining when certain plastic waste ceases to be waste.",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": "adopted",
+  "next_steps": [],
+  "key_dates": [],
+  "interpretation": null
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-16-003",
+ "issue": null
+}

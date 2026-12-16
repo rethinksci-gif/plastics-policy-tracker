@@ -606,5 +606,30 @@
       "quoted evidence absent from current original source"
     ],
     "review": "reviews/items/2026-12-14-001.json"
+  },
+  {
+    "id": "2026-12-16-001",
+    "status": "QUARANTINED",
+    "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)",
+    "reasons": [
+      "L3 reviewer: partially_supported (confidence 0.90); The stage_change field says 'parliament-council', but the source lists the status and stage reached as 'Awaiting committee decision' in the European Parliament; no Council stage change is shown."
+    ],
+    "review": "reviews/items/2026-12-16-001.json"
+  },
+  {
+    "id": "2026-12-16-002",
+    "status": "VERIFIED",
+    "source_url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49334/",
+    "reasons": [],
+    "review": "reviews/items/2026-12-16-002.json"
+  },
+  {
+    "id": "2026-12-16-003",
+    "status": "QUARANTINED",
+    "source_url": "https://environment.ec.europa.eu/news_en",
+    "reasons": [
+      "L1 stage-transition: consultation -> adopted: skips 4 stages"
+    ],
+    "review": "reviews/items/2026-12-16-003.json"
   }
 ]

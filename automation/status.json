@@ -1,30 +1,26 @@
 {
-  "checked_at": "2026-12-14T22:37:39.508891+00:00",
+  "checked_at": "2026-12-16T01:10:31.279674+00:00",
   "status": "skip",
   "last_publication": "2026-12-07-issue-004",
-  "last_successful_check": "2026-12-14T22:40:19Z",
+  "last_successful_check": "2026-12-16T01:12:43.469712+00:00",
   "reasons": [
     "edition already published in this window"
   ],
   "collection": {
     "new": [
-      "2026-12-14/oeil-iaa-4df734da81",
-      "2026-12-14/oeil-procurement-cbe914c548",
-      "2026-12-14/dg-env-news-466ce43c29",
-      "2026-12-14/dg-env-circular-a16d24860a",
-      "2026-12-14/dg-env-waste-shipments-5df57c4fed",
-      "2026-12-14/efsa-65a08a993b",
-      "2026-12-14/us-md-sb901-99c63af723",
-      "2026-12-14/de-zsvr-623fb70246",
-      "2026-12-14/cn-mee-538bed9b87",
-      "2026-12-14/pre-news-74126f2691"
+      "2026-12-16/eu-have-your-say-a5a6dda617",
+      "2026-12-16/oeil-omnibus-epr-reps-ppwr-1e84172b8f",
+      "2026-12-16/oeil-procurement-e593e0c376",
+      "2026-12-16/ep-press-c2306dffe7",
+      "2026-12-16/ep-press-93ce2cbb6e",
+      "2026-12-16/dg-env-news-cebce183ab",
+      "2026-12-16/govuk-search-3af95b25a5",
+      "2026-12-16/cn-mee-11c1d4c7ae"
     ],
-    "unchanged": 127,
-    "errors": {}
+    "unchanged": 110,
+    "errors": {
+      "unep-inc": "HTTPStatusError: HTTP 403 (empty=False)"
+    }
   },
-  "pending_snapshots": [],
-  "deployment_status": "confirmed",
-  "confirmed_revision": "6f29e08d30f8edf64770c8d50e1178a653109ccd",
-  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/49411016821",
-  "last_confirmed_publication": "2026-12-07-issue-004"
+  "pending_snapshots": []
 }
