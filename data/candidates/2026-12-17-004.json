@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-17-004",
+ "created": "2026-12-17",
+ "snapshot_id": "2026-12-17/dg-env-news-1582dabdd8",
+ "source_id": "dg-env-news",
+ "source_url": "https://environment.ec.europa.eu/news_en",
+ "source_trust": "official",
+ "title": "News - European Commission",
+ "triage": {
+  "relevance": 0.9,
+  "dossier_id": "eu-plastics-end-of-waste",
+  "new_dossier_suggestion": null,
+  "category": "adoption",
+  "reason": "The 15 December 2026 news item reports that the Commission adopted EU end-of-waste criteria for plastic waste, a new legal development within the last 60 days."
+ },
+ "draft": {
+  "dossier_id": "eu-plastics-end-of-waste",
+  "date": "2026-12-15",
+  "summary": "The Commission adopted EU end-of-waste criteria for plastic waste. The rules create legal certainty and provide a harmonised framework for determining when certain plastic waste ceases to be waste.",
+  "source_url": "https://environment.ec.europa.eu/news_en",
+  "source_quote": "Commission adopts EU end-of-waste criteria for plastic waste\nThe new rules create legal certainty and provide a harmonised framework for determining when certain plastic waste ceases to be waste.",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": "adopted",
+  "next_steps": [],
+  "key_dates": [],
+  "interpretation": "Recyclers and converters may gain a single EU-wide reference for when plastic waste ceases to be waste, which could simplify cross-border trade in recycled plastics."
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-17-004",
+ "issue": null
+}
