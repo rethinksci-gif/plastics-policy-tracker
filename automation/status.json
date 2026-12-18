@@ -1,26 +1,47 @@
 {
-  "checked_at": "2026-12-17T11:40:35.149504+00:00",
+  "checked_at": "2026-12-18T11:18:04.469928+00:00",
   "status": "skip",
   "last_publication": "2026-12-07-issue-004",
-  "last_successful_check": "2026-12-17T11:43:10Z",
+  "last_successful_check": "2026-12-18T11:20:51.922922+00:00",
   "reasons": [
     "edition already published in this window"
   ],
   "collection": {
     "new": [
-      "2026-12-17/eu-have-your-say-9aa21409ad",
-      "2026-12-17/oeil-omnibus-epr-reps-ppwr-5f34524708",
-      "2026-12-17/oeil-procurement-fb7b53b439",
-      "2026-12-17/ep-press-d235627477",
-      "2026-12-17/dg-env-news-1582dabdd8",
-      "2026-12-17/cn-ndrc-notices-f6e2d5610d"
+      "2026-12-18/eu-cellar-312cc95474",
+      "2026-12-18/eu-cellar-0fe91bbc5b",
+      "2026-12-18/eu-cellar-c9586d5892",
+      "2026-12-18/eu-cellar-a1cfdb024e",
+      "2026-12-18/eu-cellar-b20a83b61a",
+      "2026-12-18/eu-cellar-e475070667",
+      "2026-12-18/eu-have-your-say-c5ae7f9714",
+      "2026-12-18/eu-have-your-say-89587ce264",
+      "2026-12-18/oeil-procurement-f1d3bf5a85",
+      "2026-12-18/council-press-81cf9b8d5c",
+      "2026-12-18/dg-env-news-4d64b17acb",
+      "2026-12-18/efsa-6c955572c4",
+      "2026-12-18/efsa-7e45bbcdff",
+      "2026-12-18/efsa-9cced72e2e",
+      "2026-12-18/efsa-419e99382c",
+      "2026-12-18/govuk-search-31b57c8301",
+      "2026-12-18/govuk-search-d750b177ad",
+      "2026-12-18/govuk-search-5e3f69191b",
+      "2026-12-18/govuk-search-0e062eb0b7",
+      "2026-12-18/cn-mee-04b1f9fc4b"
     ],
-    "unchanged": 115,
+    "unchanged": 112,
     "errors": {}
   },
-  "pending_snapshots": [],
-  "deployment_status": "confirmed",
-  "confirmed_revision": "885484f6267574d8bcd717961ae309b8057826e4",
-  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/50044708884",
-  "last_confirmed_publication": "2026-12-07-issue-004"
+  "pending_snapshots": [
+    "2026-12-18/dg-env-news-4d64b17acb",
+    "2026-12-18/efsa-6c955572c4",
+    "2026-12-18/efsa-7e45bbcdff",
+    "2026-12-18/efsa-9cced72e2e",
+    "2026-12-18/efsa-419e99382c",
+    "2026-12-18/govuk-search-31b57c8301",
+    "2026-12-18/govuk-search-d750b177ad",
+    "2026-12-18/govuk-search-5e3f69191b",
+    "2026-12-18/govuk-search-0e062eb0b7",
+    "2026-12-18/cn-mee-04b1f9fc4b"
+  ]
 }

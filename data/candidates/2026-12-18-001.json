@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-18-001",
+ "created": "2026-12-18",
+ "snapshot_id": "2026-12-18/eu-cellar-312cc95474",
+ "source_id": "eu-cellar",
+ "source_url": "https://publications.europa.eu/resource/celex/52026DC1161",
+ "source_trust": "official",
+ "title": "COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT AND THE COUNCIL CircularEU: The Circular Economy Act",
+ "triage": {
+  "relevance": 0.9,
+  "dossier_id": "eu-cea",
+  "new_dossier_suggestion": null,
+  "category": "proposal",
+  "reason": "The Commission published its Circular Economy Act package on 15 December 2026, proposing harmonised EPR rules, mutual recognition of end-of-waste criteria and new EU-wide end-of-waste criteria for plastics."
+ },
+ "draft": {
+  "dossier_id": "eu-cea",
+  "date": "2026-12-15",
+  "summary": "The Commission published a Communication to the European Parliament and the Council on CircularEU: The Circular Economy Act, dated 15.12.2026. The Communication states that the Circular Economy Act proposes to simplify, harmonise and digitalise EPR schemes, including through a single-entry point for registration and reporting.",
+  "source_url": "https://publications.europa.eu/resource/celex/52026DC1161",
+  "source_quote": "To address those challenges,\nthe Circular Economy Act proposes to simplify, harmonise and digitalise EPR schemes,\nincluding through a single-entry point from a producer perspective for information, registration and reporting which would enable producers to meet their administrative obligations more easily and reduce duplication across Member States.",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": "proposal",
+  "next_steps": [],
+  "key_dates": [],
+  "interpretation": "The single-entry point for EPR registration and reporting could reduce cross-border administrative costs for producers and recyclers."
+ },
+ "status": "passed",
+ "review_id": "2026-12-18-001",
+ "issue": null
+}

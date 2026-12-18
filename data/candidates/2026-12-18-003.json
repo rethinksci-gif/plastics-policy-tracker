@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-18-003",
+ "created": "2026-12-18",
+ "snapshot_id": "2026-12-18/eu-cellar-c9586d5892",
+ "source_id": "eu-cellar",
+ "source_url": "https://publications.europa.eu/resource/celex/52026PC1162",
+ "source_trust": "official",
+ "title": "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the circular economy",
+ "triage": {
+  "relevance": 0.95,
+  "dossier_id": "eu-cea",
+  "new_dossier_suggestion": null,
+  "category": "proposal",
+  "reason": "The Commission published its proposal for the Circular Economy Act on 15 December 2026, introducing EU rules on end-of-waste, EPR, circular public procurement and construction audits."
+ },
+ "draft": {
+  "dossier_id": "eu-cea",
+  "date": "2026-12-15",
+  "summary": "On 15 December 2026 the European Commission published a proposal for a Regulation on the circular economy (COM(2026) 1162 final, 2026/0399(COD)). The proposal states three objectives: simplifying the regulatory framework and removing barriers to the functioning of the single market, strengthening secondary raw material markets and in particular improving access to feedstock, and reducing the Union's dependency on imports of critical raw materials. The legal basis cited is Article 114 of the Treaty on the Functioning of the European Union.",
+  "source_url": "https://publications.europa.eu/resource/celex/52026PC1162",
+  "source_quote": "The Circular Economy Act delivers on three specific objectives:\n·\nTo simplify the regulatory framework and remove barriers to the functioning of the single market;\n·\nTo strengthen secondary raw material markets and in particular improve access to feedstock;\n·\nTo reduce the dependency of the Union’s economy on imports of CRMs.",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": "proposal",
+  "next_steps": [],
+  "key_dates": [],
+  "interpretation": "If adopted, the proposal would replace the horizontal end-of-waste and extended producer responsibility provisions of Directive 2008/98/EC and introduce mutual recognition of national end-of-waste and by-product criteria, which could reduce legal uncertainty for recyclers and converters moving secondary raw materials across borders. Its Article 114 TFEU legal basis signals a shift from a directive-based to a directly applicable Regulation."
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-18-003",
+ "issue": null
+}

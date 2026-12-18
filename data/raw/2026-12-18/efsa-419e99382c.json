@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-18/efsa-419e99382c",
+ "source_id": "efsa",
+ "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/sp.efsa.2026.EN-11020",
+ "title": "Data availability for overall exposure assessment of plasticisers and pilot study of DINCH",
+ "fetched_at": "2026-12-18T11:18:36.233219Z",
+ "published": "2026-12-17",
+ "sha256": "419e99382c854cc9c859b9f93addd6e587314fcb1be4247d9edee3aba7ed9d89",
+ "trust": "official",
+ "jurisdiction": "EU",
+ "lang": "en",
+ "text": "published: Thu, 17 Dec 2026 14:15:58 +0100\n\nData availability for overall exposure assessment of plasticisers and pilot study of DINCH\n<p>This technical report provides an assessment of data availability for an exposure assessment of plasticisers authorised for use in FCMs. Evidence from data collections, scientific literature and regulatory documents was considered, covering the areas of dietary exposure, exposure from FCMs, non‐dietary exposure and overall exposure. Regarding dietary exposure, from the 76 considered plasticisers, 15 had limited or predominantly left‐censored data and 53 had no relevant exposure data at all, restraining the feasibility of an exposure assessment.</p>"
+}

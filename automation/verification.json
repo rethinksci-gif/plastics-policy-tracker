@@ -709,5 +709,79 @@
       "L1 stage-transition: consultation -> adopted: skips 4 stages"
     ],
     "review": "reviews/items/2026-12-17-004.json"
+  },
+  {
+    "id": "2026-12-18-001",
+    "status": "VERIFIED",
+    "source_url": "https://publications.europa.eu/resource/celex/52026DC1161",
+    "reasons": [],
+    "review": "reviews/items/2026-12-18-001.json"
+  },
+  {
+    "id": "2026-12-18-002",
+    "status": "QUARANTINED",
+    "source_url": "https://publications.europa.eu/resource/celex/52026PC1163",
+    "reasons": [
+      "L1 url-200: HTTP 300"
+    ],
+    "review": "reviews/items/2026-12-18-002.json"
+  },
+  {
+    "id": "2026-12-18-003",
+    "status": "QUARANTINED",
+    "source_url": "https://publications.europa.eu/resource/celex/52026PC1162",
+    "reasons": [
+      "L1 url-200: HTTP 300"
+    ],
+    "review": "reviews/items/2026-12-18-003.json"
+  },
+  {
+    "id": "2026-12-18-004",
+    "status": "VERIFIED",
+    "source_url": "https://publications.europa.eu/resource/celex/52026SC1172",
+    "reasons": [],
+    "review": "reviews/items/2026-12-18-004.json"
+  },
+  {
+    "id": "2026-12-18-005",
+    "status": "VERIFIED",
+    "source_url": "https://publications.europa.eu/resource/celex/52026SC1171",
+    "reasons": [],
+    "review": "reviews/items/2026-12-18-005.json"
+  },
+  {
+    "id": "2026-12-18-006",
+    "status": "VERIFIED",
+    "source_url": "https://publications.europa.eu/resource/celex/52026SC1170",
+    "reasons": [],
+    "review": "reviews/items/2026-12-18-006.json"
+  },
+  {
+    "id": "2026-12-18-007",
+    "status": "QUARANTINED",
+    "source_url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20156_en",
+    "reasons": [
+      "quoted evidence absent from current original source"
+    ],
+    "review": "reviews/items/2026-12-18-007.json"
+  },
+  {
+    "id": "2026-12-18-008",
+    "status": "QUARANTINED",
+    "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)",
+    "reasons": [
+      "quoted evidence absent from current original source",
+      "L3 reviewer: partially_supported (confidence 0.72); The proposed stage_change 'parliament-council' is not shown in the source: the procedure file records the stage reached as 'Awaiting committee decision' and the latest key event is the 11/11/2026 committee referral in Parliament (1st reading), i.e. the file is still in the parliamentary committee stage, not at a parliament-council stage."
+    ],
+    "review": "reviews/items/2026-12-18-008.json"
+  },
+  {
+    "id": "2026-12-18-009",
+    "status": "QUARANTINED",
+    "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/",
+    "reasons": [
+      "L1 url-200: HTTP 403"
+    ],
+    "review": "reviews/items/2026-12-18-009.json"
   }
 ]

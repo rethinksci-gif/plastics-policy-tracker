@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-18-006",
+ "created": "2026-12-18",
+ "snapshot_id": "2026-12-18/eu-cellar-e475070667",
+ "source_id": "eu-cellar",
+ "source_url": "https://publications.europa.eu/resource/celex/52026SC1170",
+ "source_trust": "official",
+ "title": "COMMISSION STAFF WORKING DOCUMENT Subsidiarity Grid Accompanying the document Proposals for REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the circular economy REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on waste electrical and electronic equipment and repealing Directive 2",
+ "triage": {
+  "relevance": 0.78,
+  "dossier_id": "eu-cea",
+  "new_dossier_suggestion": null,
+  "category": "legislative-step",
+  "reason": "Published 15 Dec 2026, this subsidiarity grid accompanies the Commission's newly tabled Circular Economy Act proposal package (including a WEEE regulation and waste framework/landfill amendments), marking a concrete legislative step within the last 60 days."
+ },
+ "draft": {
+  "dossier_id": "eu-cea",
+  "date": "2026-12-15",
+  "summary": "On 15 December 2026 the European Commission published proposals for a Regulation of the European Parliament and of the Council on the circular economy, accompanied by a Commission staff working document setting out a subsidiarity grid. The grid states that Article 114 TFEU is the appropriate legal basis for measures relating to the functioning of the internal market and that Article 192(1) TFEU is the appropriate legal basis for measures relating to the improvement of waste management.",
+  "source_url": "https://publications.europa.eu/resource/celex/52026SC1170",
+  "source_quote": "The CEA will contribute to Treaty-based objectives by improving the contribution of the circular economy to EU competitiveness, strategic autonomy, and environmental protection. For measures relating to the functioning of the internal market, Article 114 TFEU is the appropriate legal basis. For measures relating to the improvement of waste management to protect human health and the environment and ensure the prudent utilisation of natural resources, Article 192(1) TFEU is the appropriate legal basis.",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": "proposal",
+  "next_steps": [],
+  "key_dates": [
+   {
+    "date": "2026-12-15",
+    "text": "European Commission publishes the proposals for a Regulation on the circular economy, accompanied by the Subsidiarity Grid SWD(2026) 1170 final.",
+    "source_url": "https://publications.europa.eu/resource/celex/52026SC1170"
+   }
+  ],
+  "interpretation": "The split legal bases point to an internal-market Regulation for measures such as extended producer responsibility and end-of-waste criteria, while landfill and waste framework changes remain under environmental competence. Recyclers and brand owners may therefore face more harmonised EU rules on secondary raw materials and EPR, with more national and regional latitude on pay-as-you-throw and landfill measures."
+ },
+ "status": "passed",
+ "review_id": "2026-12-18-006",
+ "issue": null
+}

@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-18-004",
+ "created": "2026-12-18",
+ "snapshot_id": "2026-12-18/eu-cellar-a1cfdb024e",
+ "source_id": "eu-cellar",
+ "source_url": "https://publications.europa.eu/resource/celex/52026SC1172",
+ "source_trust": "official",
+ "title": "COMMISSION STAFF WORKING DOCUMENT EXECUTIVE SUMMARY OF THE IMPACT ASSESSMENT REPORT Accompanying the document Proposals for REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the circular economy REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on waste electrical and electronic equ",
+ "triage": {
+  "relevance": 0.85,
+  "dossier_id": "eu-cea",
+  "new_dossier_suggestion": null,
+  "category": "proposal",
+  "reason": "Impact assessment executive summary accompanying the newly tabled Circular Economy Act proposal package (with WEEE Regulation and Landfill Directive recast) is a concrete legislative step published on 15 December 2026."
+ },
+ "draft": {
+  "dossier_id": "eu-cea",
+  "date": "2026-12-15",
+  "summary": "On 15 December 2026, the European Commission published the executive summary of an impact assessment report accompanying proposals for a Regulation on the circular economy, a Regulation on waste electrical and electronic equipment and directives on the landfill of waste and on the management of waste from extractive industries.",
+  "source_url": "https://publications.europa.eu/resource/celex/52026SC1172",
+  "source_quote": "EUROPEAN COMMISSION\nStrasbourg, 15.12.2026\nSWD(2026) 1172 final\nCOMMISSION STAFF WORKING DOCUMENT\nEXECUTIVE SUMMARY OF THE IMPACT ASSESSMENT REPORT\nAccompanying the document\nProposals for\nREGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL\non the circular economy",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": "proposal",
+  "next_steps": [],
+  "key_dates": [],
+  "interpretation": "For recyclers and converters, the proposed harmonisation of Extended Producer Responsibility schemes and end-of-waste criteria may reduce cross-border compliance costs. Brand owners and producers covered by the revised WEEE rules may face moderate additional net compliance costs, while the package is intended to increase recovery of critical raw materials."
+ },
+ "status": "passed",
+ "review_id": "2026-12-18-004",
+ "issue": null
+}

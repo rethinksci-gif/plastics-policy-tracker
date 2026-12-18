@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-18-002",
+ "created": "2026-12-18",
+ "snapshot_id": "2026-12-18/eu-cellar-0fe91bbc5b",
+ "source_id": "eu-cellar",
+ "source_url": "https://publications.europa.eu/resource/celex/52026PC1163",
+ "source_trust": "official",
+ "title": "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on waste electrical and electronic equipment and repealing Directive 2012/19/EU",
+ "triage": {
+  "relevance": 0.9,
+  "dossier_id": "eu-weee",
+  "new_dossier_suggestion": null,
+  "category": "proposal",
+  "reason": "The Commission published a proposal for a Regulation on waste electrical and electronic equipment repealing Directive 2012/19/EU as part of the Circular Economy Act package, a new legislative step directly concerning the WEEE dossier."
+ },
+ "draft": {
+  "dossier_id": "eu-weee",
+  "date": "2026-12-15",
+  "summary": "On 15 December 2026 the Commission put forward a proposal for a Regulation on waste electrical and electronic equipment (COM(2026) 1163 final) that would repeal Directive 2012/19/EU. The proposal is based on Article 114 TFEU and sets a collection target of 65% for each of categories 1 to 6, while all WEEE in categories 7 to 10 would have to be collected. Categories 7 to 10 cover photovoltaic panels, wind turbines, electricity and telecommunications cables, and equipment used in data centres.",
+  "source_url": "https://publications.europa.eu/resource/celex/52026PC1163",
+  "source_quote": "This proposal’s measures will repeal Directive 2012/19/EU and replace it with a Regulation on waste electrical and electronic equipment, leading to more efficient WEEE management.",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": null,
+  "next_steps": [],
+  "key_dates": [],
+  "interpretation": "The proposed Regulation would replace national transposition of the WEEE Directive with directly applicable rules, including harmonised treatment standards and per-category preparation-for-re-use, recycling efficiency and material recovery targets for 2035 and 2040. Recyclers, producers and producer responsibility organisations may need to adapt collection, treatment and reporting systems to the proposed ten-category structure."
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-18-002",
+ "issue": null
+}

@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-18-009",
+ "created": "2026-12-18",
+ "snapshot_id": "2026-12-18/council-press-81cf9b8d5c",
+ "source_id": "council-press",
+ "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/",
+ "source_trust": "official",
+ "title": "Simplification: Council greenlights law to cut red tape for small packaging producers",
+ "triage": {
+  "relevance": 0.85,
+  "dossier_id": "eu-ppwr",
+  "new_dossier_suggestion": null,
+  "category": "adoption",
+  "reason": "The Council adopted a new regulation suspending extended producer responsibility obligations for small packaging producers, a concrete legislative change to the EU packaging EPR framework."
+ },
+ "draft": {
+  "dossier_id": "eu-ppwr",
+  "date": "2026-12-17",
+  "summary": "The Council adopted a regulation suspending extended producer responsibility for small packaging producers.",
+  "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/",
+  "source_quote": "Council adopts a new regulation suspending extended producer responsibility for small packaging producers.",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": null,
+  "next_steps": [],
+  "key_dates": [],
+  "interpretation": "If applied as described, the suspension would lift extended producer responsibility obligations for small packaging producers, while leaving other obligations under the packaging regulation untouched; whether recyclers, converters or brand owners face any operational change depends on how a small producer is defined in the text, which this release does not set out."
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-18-009",
+ "issue": null
+}
