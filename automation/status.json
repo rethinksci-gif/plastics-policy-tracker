@@ -2,7 +2,7 @@
   "checked_at": "2026-12-18T11:18:04.469928+00:00",
   "status": "skip",
   "last_publication": "2026-12-07-issue-004",
-  "last_successful_check": "2026-12-18T11:20:51.922922+00:00",
+  "last_successful_check": "2026-12-18T11:22:10Z",
   "reasons": [
     "edition already published in this window"
   ],
@@ -43,5 +43,9 @@
     "2026-12-18/govuk-search-5e3f69191b",
     "2026-12-18/govuk-search-0e062eb0b7",
     "2026-12-18/cn-mee-04b1f9fc4b"
-  ]
+  ],
+  "deployment_status": "confirmed",
+  "confirmed_revision": "2eaf05399f0b11e89aadb942d2a0ead659bc2356",
+  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/50284692364",
+  "last_confirmed_publication": "2026-12-07-issue-004"
 }
