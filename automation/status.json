@@ -1,51 +1,25 @@
 {
-  "checked_at": "2026-12-18T11:18:04.469928+00:00",
+  "checked_at": "2026-12-19T10:46:09.462542+00:00",
   "status": "skip",
   "last_publication": "2026-12-07-issue-004",
-  "last_successful_check": "2026-12-18T11:22:10Z",
+  "last_successful_check": "2026-12-19T10:47:43.521180+00:00",
   "reasons": [
     "edition already published in this window"
   ],
   "collection": {
     "new": [
-      "2026-12-18/eu-cellar-312cc95474",
-      "2026-12-18/eu-cellar-0fe91bbc5b",
-      "2026-12-18/eu-cellar-c9586d5892",
-      "2026-12-18/eu-cellar-a1cfdb024e",
-      "2026-12-18/eu-cellar-b20a83b61a",
-      "2026-12-18/eu-cellar-e475070667",
-      "2026-12-18/eu-have-your-say-c5ae7f9714",
-      "2026-12-18/eu-have-your-say-89587ce264",
-      "2026-12-18/oeil-procurement-f1d3bf5a85",
-      "2026-12-18/council-press-81cf9b8d5c",
-      "2026-12-18/dg-env-news-4d64b17acb",
-      "2026-12-18/efsa-6c955572c4",
-      "2026-12-18/efsa-7e45bbcdff",
-      "2026-12-18/efsa-9cced72e2e",
-      "2026-12-18/efsa-419e99382c",
-      "2026-12-18/govuk-search-31b57c8301",
-      "2026-12-18/govuk-search-d750b177ad",
-      "2026-12-18/govuk-search-5e3f69191b",
-      "2026-12-18/govuk-search-0e062eb0b7",
-      "2026-12-18/cn-mee-04b1f9fc4b"
+      "2026-12-19/oeil-omnibus-epr-reps-ppwr-4b284edc0d",
+      "2026-12-19/oeil-procurement-7248539756",
+      "2026-12-19/govuk-search-79bf9a55d6",
+      "2026-12-19/cn-mee-3f21e39580"
     ],
-    "unchanged": 112,
+    "unchanged": 129,
     "errors": {}
   },
   "pending_snapshots": [
-    "2026-12-18/dg-env-news-4d64b17acb",
-    "2026-12-18/efsa-6c955572c4",
-    "2026-12-18/efsa-7e45bbcdff",
-    "2026-12-18/efsa-9cced72e2e",
-    "2026-12-18/efsa-419e99382c",
-    "2026-12-18/govuk-search-31b57c8301",
-    "2026-12-18/govuk-search-d750b177ad",
-    "2026-12-18/govuk-search-5e3f69191b",
-    "2026-12-18/govuk-search-0e062eb0b7",
-    "2026-12-18/cn-mee-04b1f9fc4b"
-  ],
-  "deployment_status": "confirmed",
-  "confirmed_revision": "2eaf05399f0b11e89aadb942d2a0ead659bc2356",
-  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/50284692364",
-  "last_confirmed_publication": "2026-12-07-issue-004"
+    "2026-12-19/oeil-omnibus-epr-reps-ppwr-4b284edc0d",
+    "2026-12-19/oeil-procurement-7248539756",
+    "2026-12-19/govuk-search-79bf9a55d6",
+    "2026-12-19/cn-mee-3f21e39580"
+  ]
 }

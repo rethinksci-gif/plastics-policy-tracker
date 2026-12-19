@@ -783,5 +783,21 @@
       "L1 url-200: HTTP 403"
     ],
     "review": "reviews/items/2026-12-18-009.json"
+  },
+  {
+    "id": "2026-12-19-001",
+    "status": "QUARANTINED",
+    "source_url": "https://environment.ec.europa.eu/news_en",
+    "reasons": [
+      "L1 stage-transition: consultation -> adopted: skips 4 stages"
+    ],
+    "review": "reviews/items/2026-12-19-001.json"
+  },
+  {
+    "id": "2026-12-19-002",
+    "status": "VERIFIED",
+    "source_url": "https://www.gov.uk/government/consultations/reforming-the-packing-waste-recycling-note-prn-system",
+    "reasons": [],
+    "review": "reviews/items/2026-12-19-002.json"
   }
 ]
