@@ -2,7 +2,7 @@
   "checked_at": "2026-12-19T10:46:09.462542+00:00",
   "status": "skip",
   "last_publication": "2026-12-07-issue-004",
-  "last_successful_check": "2026-12-19T10:47:43.521180+00:00",
+  "last_successful_check": "2026-12-19T10:48:45Z",
   "reasons": [
     "edition already published in this window"
   ],
@@ -21,5 +21,9 @@
     "2026-12-19/oeil-procurement-7248539756",
     "2026-12-19/govuk-search-79bf9a55d6",
     "2026-12-19/cn-mee-3f21e39580"
-  ]
+  ],
+  "deployment_status": "confirmed",
+  "confirmed_revision": "e68cec16c2f4da4fa0f2e5a1e51bf0f7e9c6237f",
+  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/50478088545",
+  "last_confirmed_publication": "2026-12-07-issue-004"
 }
