@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-20-002",
+ "created": "2026-12-20",
+ "snapshot_id": "2026-12-19/govuk-search-79bf9a55d6",
+ "source_id": "govuk-search",
+ "source_url": "https://www.gov.uk/government/publications/extended-producer-responsibility-for-packaging-local-authority-payment-calculations-2027-to-2028",
+ "source_trust": "official",
+ "title": "Extended producer responsibility for packaging: local authority payment calculations 2027 to 2028 - GOV.UK",
+ "triage": {
+  "relevance": 0.72,
+  "dossier_id": "uk-pepr",
+  "new_dossier_suggestion": null,
+  "category": "guidance",
+  "reason": "GOV.UK published new guidance on the methodology for calculating pEPR payments to local authorities for 2027-28 (year 3), a concrete implementation step under the UK packaging EPR scheme."
+ },
+ "draft": {
+  "dossier_id": "uk-pepr",
+  "date": "2026-12-18",
+  "summary": "The Department for Environment, Food & Rural Affairs published guidance on 18 December 2026 setting out the methodology and procedure used to calculate extended producer responsibility (EPR) payments to local authorities for 2027 to 2028 (year 3). The guidance explains how EPR for packaging payments to local authorities in Northern Ireland, Scotland and Wales have been calculated for that year.",
+  "source_url": "https://www.gov.uk/government/publications/extended-producer-responsibility-for-packaging-local-authority-payment-calculations-2027-to-2028",
+  "source_quote": "This guidance explains how extended producer responsibility (EPR) for packaging payments to local authorities in Northern Ireland, Scotland and Wales have been calculated for 2027 to 2028 (year 3).",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": null,
+  "next_steps": [],
+  "key_dates": [],
+  "interpretation": "This is implementing guidance on local authority payment calculations rather than a change to the EPR for packaging regime itself; producers may find it useful for understanding how the fees they pay are distributed to local authorities in Northern Ireland, Scotland and Wales."
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-20-002",
+ "issue": null
+}

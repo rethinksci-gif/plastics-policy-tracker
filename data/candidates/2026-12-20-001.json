@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-20-001",
+ "created": "2026-12-20",
+ "snapshot_id": "2026-12-19/oeil-procurement-7248539756",
+ "source_id": "oeil-procurement",
+ "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)",
+ "source_trust": "official",
+ "title": "Procedure File: 2026/0265(COD) | Legislative Observatory | European Parliament",
+ "triage": {
+  "relevance": 0.7,
+  "dossier_id": "eu-public-procurement",
+  "new_dossier_suggestion": null,
+  "category": "legislative-step",
+  "reason": "Procedure file for the new Public Procurement Act (2026/0265(COD)) shows recent steps within the last 60 days — committee referral on 11/11/2026 and reasoned opinions from the Czech Senate (27/11/2026) and Italian Chamber (18/12/2026) — on a regulation that also amends the PPWR and Waste Framework Directive."
+ },
+ "draft": {
+  "dossier_id": "eu-public-procurement",
+  "date": "2026-11-11",
+  "summary": "On 11 November 2026, the referral of the Public Procurement Act proposal (procedure 2026/0265(COD)) to committee was announced in the European Parliament, for the first reading.",
+  "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)",
+  "source_quote": "| 11/11/2026 | Committee referral announced in Parliament, 1st reading |  |  |",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": "parliament-council",
+  "next_steps": [],
+  "key_dates": [
+   {
+    "date": "2026-09-09",
+    "text": "Legislative proposal published, COM(2026)0590",
+    "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)"
+   },
+   {
+    "date": "2026-11-11",
+    "text": "Committee referral announced in Parliament, 1st reading",
+    "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)"
+   }
+  ],
+  "interpretation": "With the file now referred to committee, Parliament's first-reading examination of the regulation that would repeal Directives 2014/23, 2014/24 and 2014/25 has begun, and the source does not indicate when a committee decision is expected."
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-20-001",
+ "issue": null
+}
