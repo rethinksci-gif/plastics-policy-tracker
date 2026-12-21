@@ -2,7 +2,7 @@
   "checked_at": "2026-12-21T12:58:06.707345+00:00",
   "status": "publish",
   "last_publication": "2026-12-21-issue-005",
-  "last_successful_check": "2026-12-21T13:10:17.839587+00:00",
+  "last_successful_check": "2026-12-21T13:12:00Z",
   "reasons": [],
   "collection": {
     "new": [
@@ -28,5 +28,9 @@
   "pending_snapshots": [
     "2026-12-21/cn-samr-recycled-plastics-dcce872d10",
     "2026-12-21/cn-mee-87816d7826"
-  ]
+  ],
+  "deployment_status": "confirmed",
+  "confirmed_revision": "ed8b8889f0e92919ae1778f587907a85affbc2d0",
+  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/50807939440",
+  "last_confirmed_publication": "2026-12-21-issue-005"
 }
