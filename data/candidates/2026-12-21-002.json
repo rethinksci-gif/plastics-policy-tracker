@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-21-002",
+ "created": "2026-12-21",
+ "snapshot_id": "2026-12-21/oeil-procurement-2d21d21c6f",
+ "source_id": "oeil-procurement",
+ "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)",
+ "source_trust": "official",
+ "title": "Procedure File: 2026/0265(COD) | Legislative Observatory | European Parliament",
+ "triage": {
+  "relevance": 0.65,
+  "dossier_id": "eu-public-procurement",
+  "new_dossier_suggestion": null,
+  "category": "legislative-step",
+  "reason": "The procedure file shows recent legislative steps in the Public Procurement Act procedure (committee referral on 11/11/2026 and new reasoned opinions on 18/12/2026), which amends the PPWR and other plastics-related EU instruments."
+ },
+ "draft": {
+  "dossier_id": "eu-public-procurement",
+  "date": "2026-11-11",
+  "summary": "On 11 November 2026 the committee referral of the proposal was announced in Parliament at first reading.",
+  "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)",
+  "source_quote": "| 11/11/2026 | Committee referral announced in Parliament, 1st reading |  |  |",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": "parliament-council",
+  "next_steps": [],
+  "key_dates": [
+   {
+    "date": "2026-11-11",
+    "text": "Committee referral announced in Parliament, 1st reading",
+    "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)"
+   },
+   {
+    "date": "2026-11-16",
+    "text": "Christian Doleschal (EPP) appointed rapporteur for the committee responsible",
+    "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)"
+   }
+  ],
+  "interpretation": "Analysis: with the file now in committee, the responsible committee's draft report and amendments will be the first point at which provisions on recycled and refurbished content and green procurement requirements can be changed, so recyclers, converters and brand owners may wish to direct engagement there."
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-21-002",
+ "issue": "2026-12-21-issue-005"
+}

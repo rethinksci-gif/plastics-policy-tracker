@@ -1,0 +1,21 @@
+{
+  "id": "PPT-2026-12-21",
+  "file": "issues/2026-12-21-issue-005.md",
+  "sha256": "d53158cb8dba9d54c10d05fcb3651f4798aa8596947b89db2b14dee81e404084",
+  "items": [
+    {
+      "id": "2026-12-18-001",
+      "status": "VERIFIED",
+      "reasons": [],
+      "source_url": "https://publications.europa.eu/resource/celex/52026DC1161",
+      "review": "reviews/items/2026-12-18-001.json"
+    },
+    {
+      "id": "2026-12-18-005",
+      "status": "VERIFIED",
+      "reasons": [],
+      "source_url": "https://publications.europa.eu/resource/celex/52026SC1171",
+      "review": "reviews/items/2026-12-18-005.json"
+    }
+  ]
+}

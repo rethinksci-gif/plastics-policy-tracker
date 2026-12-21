@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-21/cn-samr-recycled-plastics-dcce872d10",
+ "source_id": "cn-samr-recycled-plastics",
+ "url": "https://std.samr.gov.cn/gb/search/gbQueryPage?searchText=%E5%86%8D%E7%94%9F%E5%A1%91%E6%96%99&sortOrder=desc&pageSize=20&pageNumber=1",
+ "title": null,
+ "fetched_at": "2026-12-21T12:59:45.099792Z",
+ "published": null,
+ "sha256": "dcce872d10d8ce36afc74e8d15f3c3ad8456f33b455e0c103680a6a04f6a832d",
+ "trust": "official",
+ "jurisdiction": "CN",
+ "lang": "zh",
+ "text": "{\"total\":1,\"pageNumber\":1,\"rows\":[{\"id\":\"581F4B90BAB380E8E06397BE0A0AF9E7\",\"C_C_NAME\":\"再生塑料产销管理体系要求\",\"C_STD_CODE\":\"GB/T 47982-2026\",\"STD_NATURE\":\"推荐性\",\"ACT_DATE\":\"2026-11-01\",\"STATE\":\"现行\",\"ISSUE_DATE\":\"2026-07-30\",\"PROJECT_ID\":1020798}]}"
+}

@@ -2,7 +2,7 @@
  "review_id": "2026-12-19-002",
  "candidate_id": "2026-12-19-002",
  "dossier_id": "uk-pepr",
- "created": "2026-12-19T10:47:43.518939Z",
+ "created": "2026-12-21T13:06:28.146833Z",
  "impact": "high",
  "checks": [
   {
@@ -38,7 +38,7 @@
    "name": "event-date",
    "passed": true,
    "severity": "info",
-   "detail": "2026-12-17 <= today 2026-12-19"
+   "detail": "2026-12-17 <= today 2026-12-21"
   },
   {
    "layer": 1,
@@ -87,22 +87,26 @@
  },
  "model": "deepseek-flash",
  "confirm_review": {
-  "verdict": "supported",
-  "confidence": 0.95,
+  "verdict": "partially_supported",
+  "confidence": 0.75,
   "checks": {
    "quote_supports_summary": true,
    "dates_match": true,
    "numbers_match": true,
    "bodies_match": true,
    "references_match": true,
-   "no_exaggeration": true,
+   "no_exaggeration": false,
    "stage_supported": true,
    "next_steps_supported": true,
    "translation_faithful": true
   },
-  "issues": []
+  "issues": [
+   "The interpretation asserts that 'the government response itself does not set out the changes', but the source document does not provide the content of the government response or state whether it sets out changes; this is an unsupported factual claim in the analysis."
+  ]
  },
  "confirm_model": "deepseek-v4-pro",
- "outcome": "passed",
- "reasons": []
+ "outcome": "quarantined",
+ "reasons": [
+  "L3 high-impact second review (same evidence, not independent confirmation): partially_supported (confidence 0.75); The interpretation asserts that 'the government response itself does not set out the changes', but the source document does not provide the content of the government response or state whether it sets out changes; this is an unsupported factual claim in the analysis."
+ ]
 }

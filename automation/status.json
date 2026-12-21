@@ -1,19 +1,32 @@
 {
-  "checked_at": "2026-12-20T10:49:37.935358+00:00",
-  "status": "skip",
-  "last_publication": "2026-12-07-issue-004",
-  "last_successful_check": "2026-12-20T10:52:02Z",
-  "reasons": [
-    "edition already published in this window"
-  ],
+  "checked_at": "2026-12-21T12:58:06.707345+00:00",
+  "status": "publish",
+  "last_publication": "2026-12-21-issue-005",
+  "last_successful_check": "2026-12-21T13:10:17.839587+00:00",
+  "reasons": [],
   "collection": {
-    "new": [],
-    "unchanged": 133,
-    "errors": {}
+    "new": [
+      "2026-12-21/oeil-iaa-2d8e372ef6",
+      "2026-12-21/oeil-procurement-2d21d21c6f",
+      "2026-12-21/dg-env-news-d3fbf82641",
+      "2026-12-21/dg-env-ppwr-implementation-52d3e5cdb6",
+      "2026-12-21/dg-env-circular-e971e3620e",
+      "2026-12-21/dg-env-waste-shipments-741b2f065d",
+      "2026-12-21/efsa-a532f1176d",
+      "2026-12-21/efsa-a0aed2166d",
+      "2026-12-21/efsa-2c7f30e1d0",
+      "2026-12-21/cn-ndrc-notices-512f7b5936",
+      "2026-12-21/cn-samr-recycled-plastics-dcce872d10",
+      "2026-12-21/cn-mee-87816d7826"
+    ],
+    "unchanged": 144,
+    "errors": {
+      "unep-inc": "HTTPStatusError: HTTP 403 (empty=False)",
+      "es-boe": "ConnectTimeout: timed out"
+    }
   },
-  "pending_snapshots": [],
-  "deployment_status": "confirmed",
-  "confirmed_revision": "12ba886542b485bd7a206feb0b68fbca51ccc429",
-  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/50615617170",
-  "last_confirmed_publication": "2026-12-07-issue-004"
+  "pending_snapshots": [
+    "2026-12-21/cn-samr-recycled-plastics-dcce872d10",
+    "2026-12-21/cn-mee-87816d7826"
+  ]
 }

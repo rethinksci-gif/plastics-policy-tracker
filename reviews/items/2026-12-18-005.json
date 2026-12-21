@@ -2,7 +2,7 @@
  "review_id": "2026-12-18-005",
  "candidate_id": "2026-12-18-005",
  "dossier_id": "eu-cea",
- "created": "2026-12-18T11:20:09.941841Z",
+ "created": "2026-12-21T13:04:05.199297Z",
  "impact": "high",
  "checks": [
   {
@@ -38,7 +38,7 @@
    "name": "event-date",
    "passed": true,
    "severity": "info",
-   "detail": "2026-12-15 <= today 2026-12-18"
+   "detail": "2026-12-15 <= today 2026-12-21"
   },
   {
    "layer": 1,
@@ -52,7 +52,7 @@
    "name": "stage-transition",
    "passed": true,
    "severity": "info",
-   "detail": "consultation -> proposal"
+   "detail": "no stage change"
   },
   {
    "layer": 1,
@@ -71,7 +71,7 @@
  ],
  "llm_review": {
   "verdict": "supported",
-  "confidence": 0.95,
+  "confidence": 0.93,
   "checks": {
    "quote_supports_summary": true,
    "dates_match": true,

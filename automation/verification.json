@@ -618,9 +618,11 @@
   },
   {
     "id": "2026-12-16-002",
-    "status": "VERIFIED",
+    "status": "QUARANTINED",
     "source_url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49334/",
-    "reasons": [],
+    "reasons": [
+      "verification incomplete or edition-level check failed"
+    ],
     "review": "reviews/items/2026-12-16-002.json"
   },
   {
@@ -737,9 +739,11 @@
   },
   {
     "id": "2026-12-18-004",
-    "status": "VERIFIED",
+    "status": "QUARANTINED",
     "source_url": "https://publications.europa.eu/resource/celex/52026SC1172",
-    "reasons": [],
+    "reasons": [
+      "L3 high-impact second review (same evidence, not independent confirmation): partially_supported (confidence 0.70); The interpretation adds specific affected groups not stated in the source: 'recyclers and converters' and 'brand owners'. The source only mentions 'companies' and 'producers and treatment operators' as bearing costs or benefits. This introduces new factual details into the interpretation."
+    ],
     "review": "reviews/items/2026-12-18-004.json"
   },
   {
@@ -751,9 +755,11 @@
   },
   {
     "id": "2026-12-18-006",
-    "status": "VERIFIED",
+    "status": "QUARANTINED",
     "source_url": "https://publications.europa.eu/resource/celex/52026SC1170",
-    "reasons": [],
+    "reasons": [
+      "verification incomplete or edition-level check failed"
+    ],
     "review": "reviews/items/2026-12-18-006.json"
   },
   {
@@ -795,9 +801,11 @@
   },
   {
     "id": "2026-12-19-002",
-    "status": "VERIFIED",
+    "status": "QUARANTINED",
     "source_url": "https://www.gov.uk/government/consultations/reforming-the-packing-waste-recycling-note-prn-system",
-    "reasons": [],
+    "reasons": [
+      "L3 high-impact second review (same evidence, not independent confirmation): partially_supported (confidence 0.75); The interpretation asserts that 'the government response itself does not set out the changes', but the source document does not provide the content of the government response or state whether it sets out changes; this is an unsupported factual claim in the analysis."
+    ],
     "review": "reviews/items/2026-12-19-002.json"
   },
   {
@@ -817,5 +825,32 @@
       "L3 reviewer: supported (confidence 0.85); Minor, non-material: the source lists the guidance as 'From: PackUK and Department for Environment, Food & Rural Affairs'; the summary names only Defra. The attribution is not false, just incomplete.; Interpretation calls this 'implementing guidance' and refers to 'the fees they pay' being distributed; the source speaks only of 'payments to local authorities' and does not use the word implementing. This is labelled analysis and does not contradict the source or add dates, numbers or obligations."
     ],
     "review": "reviews/items/2026-12-20-002.json"
+  },
+  {
+    "id": "2026-12-21-001",
+    "status": "QUARANTINED",
+    "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD)",
+    "reasons": [
+      "quoted evidence absent from current original source"
+    ],
+    "review": "reviews/items/2026-12-21-001.json"
+  },
+  {
+    "id": "2026-12-21-002",
+    "status": "QUARANTINED",
+    "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)",
+    "reasons": [
+      "quoted evidence absent from current original source"
+    ],
+    "review": "reviews/items/2026-12-21-002.json"
+  },
+  {
+    "id": "2026-12-21-003",
+    "status": "QUARANTINED",
+    "source_url": "https://environment.ec.europa.eu/news_en",
+    "reasons": [
+      "L1 stage-transition: consultation -> adopted: skips 4 stages"
+    ],
+    "review": "reviews/items/2026-12-21-003.json"
   }
 ]

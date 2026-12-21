@@ -3,40 +3,81 @@ title: Circular Economy Act (CEA)
 short_title: Circular Economy Act
 jurisdiction: EU
 instrument: regulation
-topics: [circular-economy, secondary-raw-materials, single-market-for-waste, recycled-content]
-stage: consultation
-affected: [recyclers, converters, brand-owners, waste-traders]
+topics:
+- circular-economy
+- secondary-raw-materials
+- single-market-for-waste
+- recycled-content
+stage: proposal
+affected:
+- recyclers
+- converters
+- brand-owners
+- waste-traders
 impact: high
 official_links:
-  - https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14812_en
-  - https://publications.europa.eu/resource/celex/52025DC0870
-  - https://environment.ec.europa.eu/strategy/circular-economy_en
-summary: >-
-  A planned Commission proposal to facilitate the free movement of circular products, secondary raw materials
-  and waste, and to increase supply of and demand for recycled materials.
+- https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14812_en
+- https://publications.europa.eu/resource/celex/52025DC0870
+- https://environment.ec.europa.eu/strategy/circular-economy_en
+summary: A planned Commission proposal to facilitate the free movement of circular products, secondary
+  raw materials and waste, and to increase supply of and demand for recycled materials.
 updates:
-  - date: 2025-11-06
-    summary: >-
-      The Commission's public consultation and call for feedback on the Circular Economy Act, open from
-      1 August 2025, closed on 6 November 2025.
-    source_url: https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14812_en
-    source_quote: "receivingFeedbackStatus: CLOSED; feedbackStartDate: 2025/08/01 08:33:10; feedbackEndDate: 2025/11/06 23:59:59"
-    stage_change: consultation
-    review_id: seed-eu-cea-002
-  - date: 2025-10-21
-    summary: >-
-      The Commission work programme 2026 lists the Circular Economy Act as a legislative initiative under
-      Article 114 TFEU planned for the third quarter of 2026.
-    source_url: https://publications.europa.eu/resource/celex/52025DC0870
-    source_quote: "Circular Economy Act (legislative, Article 114 TFEU, Q3 2026)"
-    stage_change: planned
-    review_id: seed-eu-cea-001
+- date: '2026-12-15'
+  summary: On 15.12.2026, the European Commission published an impact assessment report accompanying proposals
+    for a Regulation of the European Parliament and of the Council on the circular economy, a Regulation
+    on waste electrical and electronic equipment repealing Directive 2012/19/EU, a Directive on the landfill
+    of waste (recast), and a Directive amending Directive 2006/21/EC and Directive 2008/98/EC.
+  source_url: https://publications.europa.eu/resource/celex/52026SC1171
+  source_quote: |-
+    Proposals for
+    REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL
+    on the circular economy
+    REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL
+    on waste electrical and electronic equipment and repealing Directive 2012/19/EU
+    DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL
+    on the landfill of waste (recast)
+    DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL
+    amending Directive 2006/21/EC of the European Parliament and of the Council on the management of waste from extractive industries and Directive 2008/98/EC of the European Parliament and of the Council on waste
+  source_lang: en
+  stage_change: proposal
+  review_id: 2026-12-18-005
+- date: '2026-12-15'
+  summary: 'The Commission published a Communication to the European Parliament and the Council on CircularEU:
+    The Circular Economy Act, dated 15.12.2026. The Communication states that the Circular Economy Act
+    proposes to simplify, harmonise and digitalise EPR schemes, including through a single-entry point
+    for registration and reporting.'
+  source_url: https://publications.europa.eu/resource/celex/52026DC1161
+  source_quote: |-
+    To address those challenges,
+    the Circular Economy Act proposes to simplify, harmonise and digitalise EPR schemes,
+    including through a single-entry point from a producer perspective for information, registration and reporting which would enable producers to meet their administrative obligations more easily and reduce duplication across Member States.
+  source_lang: en
+  stage_change: proposal
+  review_id: 2026-12-18-001
+- date: '2025-11-06'
+  summary: The Commission's public consultation and call for feedback on the Circular Economy Act, open
+    from 1 August 2025, closed on 6 November 2025.
+  source_url: https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14812_en
+  source_quote: 'receivingFeedbackStatus: CLOSED; feedbackStartDate: 2025/08/01 08:33:10; feedbackEndDate:
+    2025/11/06 23:59:59'
+  source_lang: en
+  stage_change: consultation
+  review_id: seed-eu-cea-002
+- date: '2025-10-21'
+  summary: The Commission work programme 2026 lists the Circular Economy Act as a legislative initiative
+    under Article 114 TFEU planned for the third quarter of 2026.
+  source_url: https://publications.europa.eu/resource/celex/52025DC0870
+  source_quote: Circular Economy Act (legislative, Article 114 TFEU, Q3 2026)
+  source_lang: en
+  stage_change: planned
+  review_id: seed-eu-cea-001
 next_steps:
-  - date: 2026-09
-    text: Proposal planned for Q3 2026 in the Commission work programme (not yet published).
-    source_url: https://publications.europa.eu/resource/celex/52025DC0870
-    status: to-be-confirmed
-  - date: 2026-12
-    text: DG Environment states the Circular Economy Act is due for adoption in 2026.
-    source_url: https://environment.ec.europa.eu/strategy/circular-economy_en
+- date: 2026-09
+  text: Proposal planned for Q3 2026 in the Commission work programme (not yet published).
+  source_url: https://publications.europa.eu/resource/celex/52025DC0870
+  status: to-be-confirmed
+- date: 2026-12
+  text: DG Environment states the Circular Economy Act is due for adoption in 2026.
+  source_url: https://environment.ec.europa.eu/strategy/circular-economy_en
+  status: expected
 key_dates: []
