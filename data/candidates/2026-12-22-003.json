@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-22-003",
+ "created": "2026-12-22",
+ "snapshot_id": "2026-12-22/govuk-search-c381f9fdc5",
+ "source_id": "govuk-search",
+ "source_url": "https://www.gov.uk/government/publications/packuk-specifying-material-subcategories-under-regulation-7-11",
+ "source_trust": "official",
+ "title": "PackUK: specifying material subcategories under regulation 7 (11) - GOV.UK",
+ "triage": {
+  "relevance": 0.85,
+  "dossier_id": "uk-pepr",
+  "new_dossier_suggestion": null,
+  "category": "guidance",
+  "reason": "PackUK published on 21 Dec 2026 the specification of two new plastic packaging material subcategories (rigid and flexible) under regulation 7(11) of the 2024 pEPR Regulations, a concrete change to producer classification and reporting obligations."
+ },
+ "draft": {
+  "dossier_id": "uk-pepr",
+  "date": "2026-12-21",
+  "summary": "PackUK published a specification under regulation 7(11) of the Producer Responsibility Obligations (Packaging and Packaging Waste) Regulations 2024 introducing two subcategories within the plastic packaging category: rigid and flexible. The publication states that the subcategories aim to improve classification and reporting accuracy for large producers and compliance schemes under the packaging Extended producer responsibility (EPR) for packaging scheme, and support consistent and accurate record-keeping.",
+  "source_url": "https://www.gov.uk/government/publications/packuk-specifying-material-subcategories-under-regulation-7-11",
+  "source_quote": "This publication introduces two subcategories within the plastic packaging category: rigid and flexible. These subcategories aim to improve classification and reporting accuracy for large producers and compliance schemes under the packaging Extended producer responsibility (EPR) for packaging scheme. The publication also supports consistent and accurate record-keeping.",
+  "source_quote_en": null,
+  "source_lang": "en",
+  "stage_change": null,
+  "next_steps": [],
+  "key_dates": [
+   {
+    "date": "2026-12-21",
+    "text": "PackUK published the specification of material subcategories under regulation 7(11), introducing rigid and flexible subcategories within the plastic packaging category.",
+    "source_url": "https://www.gov.uk/government/publications/packuk-specifying-material-subcategories-under-regulation-7-11"
+   }
+  ],
+  "interpretation": "Analysis: producers and compliance schemes will need to split their plastic packaging data into rigid and flexible streams, so converters and brand owners may need to adjust packaging specifications and record-keeping systems to capture the subcategory at the point of data collection."
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-22-003",
+ "issue": null
+}

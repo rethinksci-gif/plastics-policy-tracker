@@ -852,5 +852,30 @@
       "L1 stage-transition: consultation -> adopted: skips 4 stages"
     ],
     "review": "reviews/items/2026-12-21-003.json"
+  },
+  {
+    "id": "2026-12-22-001",
+    "status": "QUARANTINED",
+    "source_url": "https://std.samr.gov.cn/gb/search/gbQueryPage?searchText=%E5%86%8D%E7%94%9F%E5%A1%91%E6%96%99&sortOrder=desc&pageSize=20&pageNumber=1",
+    "reasons": [
+      "quoted evidence absent from current original source"
+    ],
+    "review": "reviews/items/2026-12-22-001.json"
+  },
+  {
+    "id": "2026-12-22-002",
+    "status": "VERIFIED",
+    "source_url": "https://environment.ec.europa.eu/news_en",
+    "reasons": [],
+    "review": "reviews/items/2026-12-22-002.json"
+  },
+  {
+    "id": "2026-12-22-003",
+    "status": "QUARANTINED",
+    "source_url": "https://www.gov.uk/government/publications/packuk-specifying-material-subcategories-under-regulation-7-11",
+    "reasons": [
+      "L3 reviewer: partially_supported (confidence 0.82); Date mismatch: the source shows the document was published on 22 October 2025; 21 December 2026 is only the 'Last updated' date. The key_date entry nonetheless says that on 2026-12-21 'PackUK published the specification ... introducing rigid and flexible subcategories', which misattributes the publication event to the update date.; The summary and key_dates omit what the 21 December 2026 update actually says: an annual review updating Year 3 and 4 under 'Application' to reflect that the sub-categories will not be relevant to the producer responsibility to pay disposal fees in Year 3 and 4 (2027 to 2029) under Part 5, Chapter 3 of the Regulations. This is material to how the subcategories apply.; The interpretation introduces facts and obligations not present in the source: that producers 'will need to split their plastic packaging data into rigid and flexible streams' and that 'converters and brand owners may need to adjust packaging specifications'. Converters and brand owners are not mentioned, the source only says the subcategories 'aim to improve classification and reporting accuracy', and the 21 December 2026 update expressly limits relevance for disposal-fee purposes in Years 3 and 4."
+    ],
+    "review": "reviews/items/2026-12-22-003.json"
   }
 ]

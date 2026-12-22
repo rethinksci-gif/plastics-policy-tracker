@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-22-001",
+ "created": "2026-12-22",
+ "snapshot_id": "2026-12-21/cn-samr-recycled-plastics-dcce872d10",
+ "source_id": "cn-samr-recycled-plastics",
+ "source_url": "https://std.samr.gov.cn/gb/search/gbQueryPage?searchText=%E5%86%8D%E7%94%9F%E5%A1%91%E6%96%99&sortOrder=desc&pageSize=20&pageNumber=1",
+ "source_trust": "official",
+ "title": null,
+ "triage": {
+  "relevance": 0.7,
+  "dossier_id": "cn-recycled-plastic-standards",
+  "new_dossier_suggestion": null,
+  "category": "entry-into-force",
+  "reason": "The SAMR standards database shows the new national standard GB/T 47982-2026 on recycled plastics production and sales management requirements entered into force on 2026-11-01, within the last 60 days."
+ },
+ "draft": {
+  "dossier_id": "cn-recycled-plastic-standards",
+  "date": "2026-11-01",
+  "summary": "GB/T 47982-2026, 再生塑料产销管理体系要求 (Requirements for the production and marketing management system of recycled plastics), is recorded as 现行 (in force), with an effective date of 1 November 2026. The standard was issued on 30 July 2026.",
+  "source_url": "https://std.samr.gov.cn/gb/search/gbQueryPage?searchText=%E5%86%8D%E7%94%9F%E5%A1%91%E6%96%99&sortOrder=desc&pageSize=20&pageNumber=1",
+  "source_quote": "\"C_C_NAME\":\"再生塑料产销管理体系要求\",\"C_STD_CODE\":\"GB/T 47982-2026\",\"STD_NATURE\":\"推荐性\",\"ACT_DATE\":\"2026-11-01\",\"STATE\":\"现行\",\"ISSUE_DATE\":\"2026-07-30\"",
+  "source_quote_en": "\"C_C_NAME\":\"Requirements for the production and marketing management system of recycled plastics\",\"C_STD_CODE\":\"GB/T 47982-2026\",\"STD_NATURE\":\"recommended\",\"ACT_DATE\":\"2026-11-01\",\"STATE\":\"current\",\"ISSUE_DATE\":\"2026-07-30\"",
+  "source_lang": "zh",
+  "stage_change": null,
+  "next_steps": [],
+  "key_dates": [
+   {
+    "date": "2026-07-30",
+    "text": "GB/T 47982-2026 was issued.",
+    "source_url": "https://std.samr.gov.cn/gb/search/gbQueryPage?searchText=%E5%86%8D%E7%94%9F%E5%A1%91%E6%96%99&sortOrder=desc&pageSize=20&pageNumber=1"
+   },
+   {
+    "date": "2026-11-01",
+    "text": "GB/T 47982-2026 takes effect (ACT_DATE) and is listed as 现行 (in force).",
+    "source_url": "https://std.samr.gov.cn/gb/search/gbQueryPage?searchText=%E5%86%8D%E7%94%9F%E5%A1%91%E6%96%99&sortOrder=desc&pageSize=20&pageNumber=1"
+   }
+  ],
+  "interpretation": "With GB/T 47982-2026 now in force, buyers and suppliers of recycled plastics may be asked to show management-system arrangements aligned with it; this is analysis, not part of the sourced fact."
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-22-001",
+ "issue": null
+}

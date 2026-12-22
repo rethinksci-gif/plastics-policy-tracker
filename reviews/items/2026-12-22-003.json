@@ -1,0 +1,99 @@
+{
+ "review_id": "2026-12-22-003",
+ "candidate_id": "2026-12-22-003",
+ "dossier_id": "uk-pepr",
+ "created": "2026-12-22T12:42:48.508222Z",
+ "impact": "high",
+ "checks": [
+  {
+   "layer": 1,
+   "name": "schema",
+   "passed": true,
+   "severity": "info",
+   "detail": "valid"
+  },
+  {
+   "layer": 1,
+   "name": "trusted-domain",
+   "passed": true,
+   "severity": "info",
+   "detail": "domain trust: official"
+  },
+  {
+   "layer": 1,
+   "name": "safe-markdown",
+   "passed": true,
+   "severity": "info",
+   "detail": "plain prose"
+  },
+  {
+   "layer": 1,
+   "name": "url-200",
+   "passed": true,
+   "severity": "info",
+   "detail": "HTTP 200"
+  },
+  {
+   "layer": 1,
+   "name": "event-date",
+   "passed": true,
+   "severity": "info",
+   "detail": "2026-12-21 <= today 2026-12-22"
+  },
+  {
+   "layer": 1,
+   "name": "event-age",
+   "passed": true,
+   "severity": "info",
+   "detail": "event 2026-12-21 is 1 days before detection on 2026-12-22 (limit 60)"
+  },
+  {
+   "layer": 1,
+   "name": "stage-transition",
+   "passed": true,
+   "severity": "info",
+   "detail": "no stage change"
+  },
+  {
+   "layer": 1,
+   "name": "duplicate",
+   "passed": true,
+   "severity": "info",
+   "detail": "no duplicate"
+  },
+  {
+   "layer": 2,
+   "name": "quote-provenance",
+   "passed": true,
+   "severity": "info",
+   "detail": "verbatim quote found in snapshot"
+  }
+ ],
+ "llm_review": {
+  "verdict": "partially_supported",
+  "confidence": 0.82,
+  "checks": {
+   "quote_supports_summary": true,
+   "dates_match": false,
+   "numbers_match": true,
+   "bodies_match": true,
+   "references_match": true,
+   "no_exaggeration": false,
+   "stage_supported": true,
+   "next_steps_supported": true,
+   "translation_faithful": true
+  },
+  "issues": [
+   "Date mismatch: the source shows the document was published on 22 October 2025; 21 December 2026 is only the 'Last updated' date. The key_date entry nonetheless says that on 2026-12-21 'PackUK published the specification ... introducing rigid and flexible subcategories', which misattributes the publication event to the update date.",
+   "The summary and key_dates omit what the 21 December 2026 update actually says: an annual review updating Year 3 and 4 under 'Application' to reflect that the sub-categories will not be relevant to the producer responsibility to pay disposal fees in Year 3 and 4 (2027 to 2029) under Part 5, Chapter 3 of the Regulations. This is material to how the subcategories apply.",
+   "The interpretation introduces facts and obligations not present in the source: that producers 'will need to split their plastic packaging data into rigid and flexible streams' and that 'converters and brand owners may need to adjust packaging specifications'. Converters and brand owners are not mentioned, the source only says the subcategories 'aim to improve classification and reporting accuracy', and the 21 December 2026 update expressly limits relevance for disposal-fee purposes in Years 3 and 4."
+  ]
+ },
+ "model": "deepseek-flash",
+ "confirm_review": null,
+ "confirm_model": null,
+ "outcome": "quarantined",
+ "reasons": [
+  "L3 reviewer: partially_supported (confidence 0.82); Date mismatch: the source shows the document was published on 22 October 2025; 21 December 2026 is only the 'Last updated' date. The key_date entry nonetheless says that on 2026-12-21 'PackUK published the specification ... introducing rigid and flexible subcategories', which misattributes the publication event to the update date.; The summary and key_dates omit what the 21 December 2026 update actually says: an annual review updating Year 3 and 4 under 'Application' to reflect that the sub-categories will not be relevant to the producer responsibility to pay disposal fees in Year 3 and 4 (2027 to 2029) under Part 5, Chapter 3 of the Regulations. This is material to how the subcategories apply.; The interpretation introduces facts and obligations not present in the source: that producers 'will need to split their plastic packaging data into rigid and flexible streams' and that 'converters and brand owners may need to adjust packaging specifications'. Converters and brand owners are not mentioned, the source only says the subcategories 'aim to improve classification and reporting accuracy', and the 21 December 2026 update expressly limits relevance for disposal-fee purposes in Years 3 and 4."
+ ]
+}
