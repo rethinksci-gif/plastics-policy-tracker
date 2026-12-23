@@ -877,5 +877,31 @@
       "L3 reviewer: partially_supported (confidence 0.82); Date mismatch: the source shows the document was published on 22 October 2025; 21 December 2026 is only the 'Last updated' date. The key_date entry nonetheless says that on 2026-12-21 'PackUK published the specification ... introducing rigid and flexible subcategories', which misattributes the publication event to the update date.; The summary and key_dates omit what the 21 December 2026 update actually says: an annual review updating Year 3 and 4 under 'Application' to reflect that the sub-categories will not be relevant to the producer responsibility to pay disposal fees in Year 3 and 4 (2027 to 2029) under Part 5, Chapter 3 of the Regulations. This is material to how the subcategories apply.; The interpretation introduces facts and obligations not present in the source: that producers 'will need to split their plastic packaging data into rigid and flexible streams' and that 'converters and brand owners may need to adjust packaging specifications'. Converters and brand owners are not mentioned, the source only says the subcategories 'aim to improve classification and reporting accuracy', and the 21 December 2026 update expressly limits relevance for disposal-fee purposes in Years 3 and 4."
     ],
     "review": "reviews/items/2026-12-22-003.json"
+  },
+  {
+    "id": "2026-12-23-001",
+    "status": "QUARANTINED",
+    "source_url": "https://publications.europa.eu/resource/celex/32026R2859",
+    "reasons": [
+      "L3 high-impact second review (same evidence, not independent confirmation): partially_supported (confidence 0.70); The interpretation's statement 'producers above that threshold still have to comply with Article 45(3)' contradicts Article 1(1), second subparagraph, which allows Member States to exempt microenterprises not covered by the suspension, including those above the 1 tonne threshold.; The summary omits that the suspension applies only to producers as defined in Article 3(1), point (15)(c) or (d) of Regulation (EU) 2025/40, making the category broader than in the source."
+    ],
+    "review": "reviews/items/2026-12-23-001.json"
+  },
+  {
+    "id": "2026-12-23-002",
+    "status": "QUARANTINED",
+    "source_url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265(COD)",
+    "reasons": [
+      "quoted evidence absent from current original source",
+      "L3 reviewer: partially_supported (confidence 0.68); `stage_change` is set to \"parliament-council\", but the source shows no Council stage: the file is in Parliament at first reading with \"Awaiting committee decision\". The source contains no event marking a move to the Council, so the proposed stage change is not supported.; The interpretation introduces a substantive fact not in the source: that the proposed rules touch \"recycled and refurbished content\". The OEIL page lists repeals/amendments (e.g. Directive 2008/98, Regulation 2025/40) but says nothing about recycled or refurbished content in the procurement rules.; The interpretation presents \"the rapporteur's draft report\" as the next milestone; the source only lists the 06/04/2027 amendment deadline and does not mention a draft report being scheduled."
+    ],
+    "review": "reviews/items/2026-12-23-002.json"
+  },
+  {
+    "id": "2026-12-23-003",
+    "status": "VERIFIED",
+    "source_url": "https://environment.ec.europa.eu/news_en",
+    "reasons": [],
+    "review": "reviews/items/2026-12-23-003.json"
   }
 ]
