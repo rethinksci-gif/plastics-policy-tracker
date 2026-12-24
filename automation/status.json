@@ -1,26 +1,19 @@
 {
-  "checked_at": "2026-12-23T12:18:43.426157+00:00",
+  "checked_at": "2026-12-24T12:27:06.737607+00:00",
   "status": "skip",
   "last_publication": "2026-12-21-issue-005",
-  "last_successful_check": "2026-12-23T12:23:17Z",
+  "last_successful_check": "2026-12-24T12:28:05.108746+00:00",
   "reasons": [
     "edition already published in this window"
   ],
   "collection": {
     "new": [
-      "2026-12-23/eu-cellar-07347b3984",
-      "2026-12-23/oeil-procurement-d4b7e36784",
-      "2026-12-23/dg-env-news-aafd8d77ff",
-      "2026-12-23/govuk-search-73922fa3cc",
-      "2026-12-23/cn-ndrc-notices-d3476f12df",
-      "2026-12-23/cn-mee-7df21396f8"
+      "2026-12-24/eu-have-your-say-63bd872b15",
+      "2026-12-24/oeil-procurement-b676379c2a",
+      "2026-12-24/cn-ndrc-notices-1e2dcac994"
     ],
-    "unchanged": 131,
+    "unchanged": 134,
     "errors": {}
   },
-  "pending_snapshots": [],
-  "deployment_status": "confirmed",
-  "confirmed_revision": "bd25982327189cecf57897ef6f07759e9d1ee366",
-  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/51331007704",
-  "last_confirmed_publication": "2026-12-21-issue-005"
+  "pending_snapshots": []
 }

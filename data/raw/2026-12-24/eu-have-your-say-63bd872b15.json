@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-24/eu-have-your-say-63bd872b15",
+ "source_id": "eu-have-your-say",
+ "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20260_en",
+ "title": "Labelling requirements for fruit plant propagating material produced by in vitro propagation",
+ "fetched_at": "2026-12-24T12:27:17.911285Z",
+ "published": null,
+ "sha256": "63bd872b15aea23214bbaa2bc1d0944e26d11245c01fa700ae4dfbc6464e1290",
+ "trust": "official",
+ "jurisdiction": "EU",
+ "lang": "en",
+ "text": "shortTitle: Labelling requirements for fruit plant propagating material produced by in vitro propagation\nreference: Ares(2026)11915545\nforeseenActType: DIR_IMPL\ninitiativeStatus: ACTIVE\nfrontEndStage: INIT_PLANNED; receivingFeedbackStatus: DISABLED; feedbackStartDate: 2026/12/23 17:18:24; feedbackEndDate: None\n\nsnippet: Implementing Directive 2014/96/EU lays down labelling, sealing and\npackaging\nrequirements for propagating material and fruit plants of EU"
+}
