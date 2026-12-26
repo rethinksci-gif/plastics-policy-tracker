@@ -1,22 +1,17 @@
 {
-  "checked_at": "2026-12-25T12:12:43.014342+00:00",
+  "checked_at": "2026-12-26T11:40:30.091714+00:00",
   "status": "skip",
   "last_publication": "2026-12-21-issue-005",
-  "last_successful_check": "2026-12-25T12:14:46Z",
+  "last_successful_check": "2026-12-26T11:41:16.724398+00:00",
   "reasons": [
     "edition already published in this window"
   ],
   "collection": {
     "new": [
-      "2026-12-25/eu-have-your-say-c455245b63",
-      "2026-12-25/cn-mee-4142c58cc8"
+      "2026-12-26/cn-mee-a53d8bcce0"
     ],
-    "unchanged": 135,
+    "unchanged": 136,
     "errors": {}
   },
-  "pending_snapshots": [],
-  "deployment_status": "confirmed",
-  "confirmed_revision": "6ca4c7bd7531345c7c2d2d14b5fd8b3a913d4d95",
-  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/51783302560",
-  "last_confirmed_publication": "2026-12-21-issue-005"
+  "pending_snapshots": []
 }
