@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-28-002",
+ "created": "2026-12-28",
+ "snapshot_id": "2026-12-28/cn-samr-recycled-plastics-e9ebf6ed99",
+ "source_id": "cn-samr-recycled-plastics",
+ "source_url": "https://std.samr.gov.cn/gb/search/gbQueryPage?searchText=%E5%86%8D%E7%94%9F%E5%A1%91%E6%96%99&sortOrder=desc&pageSize=20&pageNumber=1",
+ "source_trust": "official",
+ "title": null,
+ "triage": {
+  "relevance": 0.7,
+  "dossier_id": "cn-recycled-plastic-standards",
+  "new_dossier_suggestion": null,
+  "category": "entry-into-force",
+  "reason": "The SAMR standards listing shows GB/T 47982-2026 on recycled plastics production-sales management requirements entered into force on 2026-11-01, within the last 60 days."
+ },
+ "draft": {
+  "dossier_id": "cn-recycled-plastic-standards",
+  "date": "2025-10-31",
+  "summary": "GB/T 46442-2025, a recommended standard titled Plastics — Determination of colour difference of recycled plastics, was issued on 31 October 2025 and took effect on 1 May 2026.",
+  "source_url": "https://std.samr.gov.cn/gb/search/gbQueryPage?searchText=%E5%86%8D%E7%94%9F%E5%A1%91%E6%96%99&sortOrder=desc&pageSize=20&pageNumber=1",
+  "source_quote": "{\"id\":\"42BA7D06A26CE936E06397BE0A0ACDC9\",\"C_C_NAME\":\"塑料 再生塑料色差的测定\",\"C_STD_CODE\":\"GB/T 46442-2025\",\"STD_NATURE\":\"推荐性\",\"ACT_DATE\":\"2026-05-01\",\"STATE\":\"现行\",\"ISSUE_DATE\":\"2025-10-31\",\"PROJECT_ID\":1012592}",
+  "source_quote_en": "{\"id\":\"42BA7D06A26CE936E06397BE0A0ACDC9\",\"C_C_NAME\":\"Plastics — Determination of colour difference of recycled plastics\",\"C_STD_CODE\":\"GB/T 46442-2025\",\"STD_NATURE\":\"Recommended\",\"ACT_DATE\":\"2026-05-01\",\"STATE\":\"Current\",\"ISSUE_DATE\":\"2025-10-31\",\"PROJECT_ID\":1012592}",
+  "source_lang": "zh",
+  "stage_change": null,
+  "next_steps": [],
+  "key_dates": [
+   {
+    "date": "2025-10-31",
+    "text": "GB/T 46442-2025 issued.",
+    "source_url": "https://std.samr.gov.cn/gb/search/gbQueryPage?searchText=%E5%86%8D%E7%94%9F%E5%A1%91%E6%96%99&sortOrder=desc&pageSize=20&pageNumber=1"
+   },
+   {
+    "date": "2026-05-01",
+    "text": "GB/T 46442-2025 takes effect (ACT_DATE); listed as 现行 (current).",
+    "source_url": "https://std.samr.gov.cn/gb/search/gbQueryPage?searchText=%E5%86%8D%E7%94%9F%E5%A1%91%E6%96%99&sortOrder=desc&pageSize=20&pageNumber=1"
+   }
+  ],
+  "interpretation": "A published test method for colour difference in recycled plastics gives recyclers, converters and brand owners a common basis for colour specifications and incoming-material checks. This is analysis, not a statement in the source."
+ },
+ "status": "quarantined",
+ "review_id": "2026-12-28-002",
+ "issue": null
+}

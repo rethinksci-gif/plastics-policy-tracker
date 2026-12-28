@@ -1,19 +1,21 @@
 {
-  "checked_at": "2026-12-27T11:47:46.089741+00:00",
+  "checked_at": "2026-12-28T14:16:05.954082+00:00",
   "status": "skip",
   "last_publication": "2026-12-21-issue-005",
-  "last_successful_check": "2026-12-27T11:49:59Z",
+  "last_successful_check": "2026-12-28T14:17:45.327298+00:00",
   "reasons": [
     "edition already published in this window"
   ],
   "collection": {
-    "new": [],
-    "unchanged": 136,
+    "new": [
+      "2026-12-28/oeil-iaa-3729b98e25",
+      "2026-12-28/us-me-dep-0daca79f92",
+      "2026-12-28/de-zsvr-4599180f3f",
+      "2026-12-28/cn-samr-recycled-plastics-e9ebf6ed99",
+      "2026-12-28/cn-mee-0cdb9bd98e"
+    ],
+    "unchanged": 152,
     "errors": {}
   },
-  "pending_snapshots": [],
-  "deployment_status": "confirmed",
-  "confirmed_revision": "a38ca8796746fc3ee1e53590c505e720ba577d97",
-  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/52104001180",
-  "last_confirmed_publication": "2026-12-21-issue-005"
+  "pending_snapshots": []
 }
