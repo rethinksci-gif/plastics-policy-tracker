@@ -1,25 +1,22 @@
 {
-  "checked_at": "2026-12-28T14:16:05.954082+00:00",
+  "checked_at": "2026-12-29T13:31:25.112037+00:00",
   "status": "skip",
   "last_publication": "2026-12-21-issue-005",
-  "last_successful_check": "2026-12-28T14:19:01Z",
+  "last_successful_check": "2026-12-29T13:33:29.504397+00:00",
   "reasons": [
     "edition already published in this window"
   ],
   "collection": {
     "new": [
-      "2026-12-28/oeil-iaa-3729b98e25",
-      "2026-12-28/us-me-dep-0daca79f92",
-      "2026-12-28/de-zsvr-4599180f3f",
-      "2026-12-28/cn-samr-recycled-plastics-e9ebf6ed99",
-      "2026-12-28/cn-mee-0cdb9bd98e"
+      "2026-12-29/cn-ndrc-notices-6e5c598359",
+      "2026-12-29/cn-mee-264bbf5f26"
     ],
-    "unchanged": 152,
-    "errors": {}
+    "unchanged": 133,
+    "errors": {
+      "unep-inc": "HTTPStatusError: HTTP 403 (empty=False)",
+      "es-boe": "ConnectTimeout: timed out",
+      "it-gazzetta": "ConnectTimeout: timed out"
+    }
   },
-  "pending_snapshots": [],
-  "deployment_status": "confirmed",
-  "confirmed_revision": "020fb8d251c9907d0108308b521099f0733cfd47",
-  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/52313481697",
-  "last_confirmed_publication": "2026-12-21-issue-005"
+  "pending_snapshots": []
 }
