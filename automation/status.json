@@ -1,26 +1,17 @@
 {
-  "checked_at": "2026-12-29T13:31:25.112037+00:00",
+  "checked_at": "2026-12-30T12:50:16.528671+00:00",
   "status": "skip",
   "last_publication": "2026-12-21-issue-005",
-  "last_successful_check": "2026-12-29T13:35:06Z",
+  "last_successful_check": "2026-12-30T12:51:14.288745+00:00",
   "reasons": [
     "edition already published in this window"
   ],
   "collection": {
     "new": [
-      "2026-12-29/cn-ndrc-notices-6e5c598359",
-      "2026-12-29/cn-mee-264bbf5f26"
+      "2026-12-30/cn-mee-351bcb2a89"
     ],
-    "unchanged": 133,
-    "errors": {
-      "unep-inc": "HTTPStatusError: HTTP 403 (empty=False)",
-      "es-boe": "ConnectTimeout: timed out",
-      "it-gazzetta": "ConnectTimeout: timed out"
-    }
+    "unchanged": 132,
+    "errors": {}
   },
-  "pending_snapshots": [],
-  "deployment_status": "confirmed",
-  "confirmed_revision": "e8f4bfca78436460f66ad1d33c03c44fdf3229ef",
-  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/52531696388",
-  "last_confirmed_publication": "2026-12-21-issue-005"
+  "pending_snapshots": []
 }
