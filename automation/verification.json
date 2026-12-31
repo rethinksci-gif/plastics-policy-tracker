@@ -928,5 +928,14 @@
       "L1 event-age: event 2025-10-31 is 423 days before detection on 2026-12-28 (limit 60)"
     ],
     "review": "reviews/items/2026-12-28-002.json"
+  },
+  {
+    "id": "2026-12-31-001",
+    "status": "QUARANTINED",
+    "source_url": "https://www.gov.uk/government/publications/packaging-producer-responsibility-monitoring-plan-2027",
+    "reasons": [
+      "L3 high-impact second review (same evidence, not independent confirmation): partially_supported (confidence 0.75); The interpretation adds an unsupported factual claim: that businesses may expect compliance checks on reported packaging data and should keep evidence ready. The source only says the Environment Agency monitors compliance and proposes organisations to monitor, without mentioning data reported, packaging weights, activity evidence, or any obligation to keep evidence."
+    ],
+    "review": "reviews/items/2026-12-31-001.json"
   }
 ]
