@@ -1,25 +1,17 @@
 {
-  "checked_at": "2026-12-31T13:05:46.128957+00:00",
+  "checked_at": "2027-01-01T13:39:17.601111+00:00",
   "status": "skip",
   "last_publication": "2026-12-21-issue-005",
-  "last_successful_check": "2026-12-31T13:08:14Z",
+  "last_successful_check": "2027-01-01T13:40:09.092445+00:00",
   "reasons": [
     "edition already published in this window"
   ],
   "collection": {
     "new": [
-      "2026-12-31/govuk-search-49ffc85549",
-      "2026-12-31/govuk-search-b06e85ecf2",
-      "2026-12-31/es-boe-231964ed74",
-      "2026-12-31/cn-ndrc-notices-b7194f4f48",
-      "2026-12-31/cn-mee-05aa1c123b"
+      "2027-01-01/cn-mee-a2ebdfe0ce"
     ],
-    "unchanged": 131,
+    "unchanged": 134,
     "errors": {}
   },
-  "pending_snapshots": [],
-  "deployment_status": "confirmed",
-  "confirmed_revision": "c7d14c2e8dbdc9b962eccd45b31e712911f27d31",
-  "deployment_run_url": "https://github.com/rethinksci-gif/plastics-policy-tracker/actions/runs/52970099151",
-  "last_confirmed_publication": "2026-12-21-issue-005"
+  "pending_snapshots": []
 }
